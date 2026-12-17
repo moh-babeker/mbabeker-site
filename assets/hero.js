@@ -2,7 +2,7 @@
    خلفية الواجهة: مظلات الورود (مشروع فَيء)
    - تظهر الصورة الثابتة فوراً، ثم يُحمّل الفيديو بعد اكتمال الصفحة.
    - الفيديو يبدأ من الصورة نفسها، فلا يلاحظ الزائر التبديل.
-   - لا يعمل الفيديو مع: توفير البيانات، الشبكة البطيئة، تقليل الحركة.
+   - لا يعمل الفيديو مع: توفير البيانات، شبكة 2G، تقليل الحركة.
      في كل هذه الحالات تبقى الصورة.
    ===================================================================== */
 (() => {
@@ -16,7 +16,7 @@
   const tall = matchMedia('(max-aspect-ratio: 4/5)').matches;       // الجوال بالطول
   const name = tall ? 'mobile' : 'desktop';
 
-  let on = true, started = false;
+  let on = true, started = false, ready = false;
 
   function showImage(src) {
     img.onload = () => {
@@ -29,12 +29,12 @@
   function allowed() {
     const c = navigator.connection || {};
     return !matchMedia('(prefers-reduced-motion: reduce)').matches
-      && !c.saveData && !/(^|-)2g$|^3g$/.test(c.effectiveType || '');
+      && !c.saveData && !/2g$/.test(c.effectiveType || '');
   }
 
   const visible = () => on && !document.hidden && !home.classList.contains('hidden');
   function sync() {
-    if (!started) return;
+    if (!ready) return;
     if (visible()) video.play().catch(() => {}); else video.pause();
   }
 
@@ -53,8 +53,12 @@
       // نُظهره بعد أول إطار فعلي حتى لا يظهر وميض
       if (video.requestVideoFrameCallback) video.requestVideoFrameCallback(reveal); else setTimeout(reveal, 120);
     }, { once: true });
+    // ننتظر حتى يكفي المحمَّل للعرض دون تقطيع؛ وآيفون لا يحمّل قبل التشغيل فنبدأ بعد مهلة
+    const go = () => { if (!ready) { ready = true; sync(); } };
+    video.addEventListener('canplaythrough', go, { once: true });
+    setTimeout(go, 'ontouchend' in document ? 1200 : 9000);
+    video.preload = 'auto';
     video.load();
-    sync();
   }
 
   document.addEventListener('visibilitychange', sync);
