@@ -44,14 +44,13 @@
         .hero-line { width: max(2px, calc(var(--h) * .024)); height: calc(var(--h) * 1.06); background: #0ea5e9; flex: none; }
         .hero-name { font-size: calc(var(--h) * .40); line-height: 1.15; font-weight: 800; color: #fff; letter-spacing: .02em; white-space: nowrap; text-transform: uppercase; text-shadow: 0 2px 14px rgba(2,6,23,.65); }
         .hero-role { font-size: max(8.5px, calc(var(--h) * .148)); line-height: 1.4; margin-top: calc(var(--h) * .08); font-weight: 700; color: #38bdf8; letter-spacing: .09em; white-space: nowrap; text-transform: uppercase; text-shadow: 0 1px 8px rgba(2,6,23,.9); }
-        [dir="rtl"] .hero-name, [dir="rtl"] .hero-role { letter-spacing: 0; }
+        [dir="rtl"] .hero-role { letter-spacing: 0; }
         [dir="rtl"] .hero-role { font-size: max(13px, calc(var(--h) * .19)); }
         .hero-actions { margin-top: clamp(26px, 3.6vw, 52px); }
         @media (max-width: 480px) {
             .hero-lockup { --h: 15.2vw; gap: 3.2vw; }
             .hero-name { font-size: 6vw; letter-spacing: 0; }
             .hero-role { font-size: 2.18vw; letter-spacing: .045em; }
-            [dir="rtl"] .hero-name { font-size: 8vw; }
             [dir="rtl"] .hero-role { font-size: 3.6vw; }
             .hero-shade { background:
                 radial-gradient(ellipse 120% 30% at 50% 50%, rgba(2,6,23,.84) 0%, rgba(2,6,23,.66) 45%, rgba(2,6,23,.18) 80%, transparent 100%),
