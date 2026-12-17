@@ -1,0 +1,112 @@
+{
+  "ar": {
+    "title": "فلل جرير",
+    "slug": "jarir-villas",
+    "category": "arch",
+    "order": 7,
+    "published": true,
+    "year": "2025",
+    "cover": "/public/images/projects/jarir-villas/cover-axonometric.webp",
+    "client": "جهة غير مصرح بها",
+    "location": "حي جرير، الرياض",
+    "summary": "أربع فلل مستقلة على أرض واحدة، تتلاصق ظهراً لظهر وتبدو من الشارع مبنى واحداً هادئاً.",
+    "body": "> **أربع فلل سكنية — قيد التنفيذ**\n\nكيف تجتمع أربع فلل على أرض واحدة دون أن يفقد أي ساكن خصوصيته؟ تتلاصق الفلل ظهراً لظهر، وتفتح كل اثنتين منها على شارع، ويتشابك التوزيع الداخلي بحيث يبقى لكل جزء مدخله وهدوؤه.\n\n- **أربع** فلل مستقلة على أرض نحو **30 × 30 م**\n- ثلاثة طوابق لكل فيلا، وسطح مزروع\n- مدخلان وموقفا سيارة ودرجان لكل فيلا",
+    "gallery": [
+      {
+        "img": "/public/images/projects/jarir-villas/street-view.webp",
+        "size": "wide",
+        "caption": "كتلة تطفو فوق الشارع",
+        "text": "ترتفع الكتلة الرئيسية عن الشارع، فتظلّل المداخل ومواقف السيارات تحتها. ويتراجع الطابق الأخير خلف سطح مزروع، فيخفّ حجم المبنى ويكسب السكان مساحة خارجية خاصة."
+      },
+      {
+        "img": "/public/images/projects/jarir-villas/front-view.webp",
+        "size": "wide",
+        "caption": "خصوصية تُفتح وتُغلق",
+        "text": "تكسو الواجهة شرائح رأسية تنفتح أجزاء منها كالمصاريع. يتحكم الساكن بالضوء والهواء والرؤية، وتتغيّر الواجهة مع حركة الحياة خلفها."
+      },
+      {
+        "img": "/public/images/projects/jarir-villas/detail-corner.webp",
+        "size": "half",
+        "caption": "لياسة بنقش يدوي مروحي",
+        "text": ""
+      },
+      {
+        "img": "/public/images/projects/jarir-villas/detail-entrance.webp",
+        "size": "half",
+        "caption": "فتحات هندسية عند المدخل",
+        "text": ""
+      },
+      {
+        "img": "/public/images/projects/jarir-villas/plan-ground.webp",
+        "size": "side",
+        "caption": "الطابق الأرضي: مدخلان لكل فيلا",
+        "text": "تتكوّن كل فيلا من جزأين متداخلين، لكل منهما مدخله وموقفه ودرجه. الجزء الأول، باللون الرملي، يضم المجلس وصالة الطعام والمعيشة. والثاني، باللون الأزرق، يصعد مباشرة إلى الأعلى."
+      },
+      {
+        "img": "/public/images/projects/jarir-villas/plan-first.webp",
+        "size": "side",
+        "caption": "الطابق الأول: حيث يلتقي الجزآن",
+        "text": "يتقاسم الجزآن الطابق دون أن يتقاطعا: غرف نوم الجزء الأول في جهة، ومعيشة الجزء الثاني ومطبخه ومجلسه في الجهة الأخرى."
+      },
+      {
+        "img": "/public/images/projects/jarir-villas/plan-second.webp",
+        "size": "side",
+        "caption": "الطابق الثاني: غرف وسطح مزروع",
+        "text": "ثلاث غرف نوم للجزء الثاني، يحيط بها سطح مزروع يطل على الشارع من خلف حاجز يحفظ الخصوصية."
+      }
+    ],
+    "seo_description": "فلل جرير في الرياض من تصميم المعماري محمد بابكر: أربع فلل مستقلة على أرض واحدة، بواجهة من الشرائح الرأسية واللياسة المنقوشة وسطح مزروع."
+  },
+  "en": {
+    "title": "Jarir Villas",
+    "client": "Undisclosed client",
+    "location": "Jarir District, Riyadh",
+    "summary": "Four independent villas on one plot, set back to back and reading from the street as a single calm building.",
+    "body": "> **Four residential villas — under construction**\n\nHow can four villas share one plot without any resident losing their privacy? The villas stand back to back, each pair opening onto its own street, and the interiors interlock so that every part keeps its own entrance and its own calm.\n\n- **Four** independent villas on a plot of about **30 × 30 m**\n- Three floors per villa, with a planted terrace\n- Two entrances, two car ports and two staircases per villa",
+    "gallery": [
+      {
+        "img": "/public/images/projects/jarir-villas/street-view.webp",
+        "size": "wide",
+        "caption": "A volume floating above the street",
+        "text": "The main volume lifts off the street, shading the entrances and car ports beneath it. The top floor steps back behind a planted terrace, lightening the building and giving residents a private outdoor space."
+      },
+      {
+        "img": "/public/images/projects/jarir-villas/front-view.webp",
+        "size": "wide",
+        "caption": "Privacy that opens and closes",
+        "text": "Vertical slats wrap the façade, and parts of them swing open like shutters. Residents control light, air and views, and the façade changes with the life behind it."
+      },
+      {
+        "img": "/public/images/projects/jarir-villas/detail-corner.webp",
+        "size": "half",
+        "caption": "Plaster hand-combed in a fan pattern",
+        "text": ""
+      },
+      {
+        "img": "/public/images/projects/jarir-villas/detail-entrance.webp",
+        "size": "half",
+        "caption": "Geometric openings at the entrance",
+        "text": ""
+      },
+      {
+        "img": "/public/images/projects/jarir-villas/plan-ground.webp",
+        "size": "side",
+        "caption": "Ground floor: two entrances per villa",
+        "text": "Each villa is made of two interlocking parts, each with its own entrance, car port and staircase. The first, in sand, holds the majlis, dining and living rooms. The second, in blue, leads straight upstairs."
+      },
+      {
+        "img": "/public/images/projects/jarir-villas/plan-first.webp",
+        "size": "side",
+        "caption": "First floor: where the two parts meet",
+        "text": "The two parts share this floor without crossing paths: bedrooms of the first on one side; living room, kitchen and majlis of the second on the other."
+      },
+      {
+        "img": "/public/images/projects/jarir-villas/plan-second.webp",
+        "size": "side",
+        "caption": "Second floor: bedrooms and a planted terrace",
+        "text": "Three bedrooms for the second part, wrapped by a planted terrace that overlooks the street from behind a parapet that keeps it private."
+      }
+    ],
+    "seo_description": "Jarir Villas in Riyadh by architect Mohammed Babeker: four independent villas on one plot, with a façade of vertical slats and combed plaster and planted terraces."
+  }
+}
