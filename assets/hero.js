@@ -2,24 +2,17 @@
    خلفية الواجهة: مظلات الورود (مشروع فَيء)
    - تظهر الصورة الثابتة فوراً، ثم يُحمّل الفيديو بعد اكتمال الصفحة.
    - الفيديو يبدأ من الصورة نفسها، فلا يلاحظ الزائر التبديل.
-   - حسب توقيت الرياض: نهاراً تبدأ المظلات مفتوحة، ومساءً تبدأ مطوية.
    - لا يعمل الفيديو مع: توفير البيانات، الشبكة البطيئة، تقليل الحركة.
      في كل هذه الحالات تبقى الصورة.
-   للتجربة: أضف ?time=day أو ?time=night إلى الرابط.
    ===================================================================== */
 (() => {
   const DIR = '/public/images/hero/';
   const V = 'v1';                       // غيّر الرقم عند استبدال الملفات
-  const NIGHT_AT = 170 / 24;            // لحظة اكتمال الطي داخل الفيديو (بالثواني)
   const img = document.getElementById('heroBgImg');
   const video = document.getElementById('heroBgVideo');
-  const tint = document.getElementById('heroNight');
   const home = document.getElementById('home');
   if (!img || !video || !home) return;
 
-  const asked = new URLSearchParams(location.search).get('time');
-  const hour = (new Date().getUTCHours() + 3) % 24;                 // الرياض = UTC+3 طوال السنة
-  const night = asked ? asked === 'night' : (hour >= 18 || hour < 6);
   const tall = matchMedia('(max-aspect-ratio: 4/5)').matches;       // الجوال بالطول
   const name = tall ? 'mobile' : 'desktop';
 
@@ -55,7 +48,6 @@
     add('.av1.mp4', `video/mp4; codecs="av01.0.${tall ? '08' : '12'}M.08"`);
     add('.hevc.mp4', 'video/mp4; codecs="hvc1.1.6.L123.B0"');
     add('.h264.mp4', 'video/mp4; codecs="avc1.640028"');
-    if (night) video.addEventListener('loadedmetadata', () => { video.currentTime = NIGHT_AT; }, { once: true });
     video.addEventListener('playing', () => {
       const reveal = () => { if (on) video.classList.replace('opacity-0', 'opacity-100'); };
       // نُظهره بعد أول إطار فعلي حتى لا يظهر وميض
@@ -68,8 +60,7 @@
   document.addEventListener('visibilitychange', sync);
   new MutationObserver(sync).observe(home, { attributes: true, attributeFilter: ['class'] });
 
-  if (night && tint) tint.classList.replace('opacity-0', 'opacity-100');
-  showImage(`${DIR}${name}-${night ? 'closed' : 'open'}-${V}.webp`);
+  showImage(`${DIR}${name}-open-${V}.webp`);
 
   // بعد اكتمال الصفحة ثم في وقت فراغ المتصفح
   const later = () => ('requestIdleCallback' in window ? requestIdleCallback(start, { timeout: 2000 }) : setTimeout(start, 600));
@@ -81,7 +72,6 @@
     on = false;
     sync();
     video.classList.replace('opacity-100', 'opacity-0');
-    if (tint) tint.classList.replace('opacity-100', 'opacity-0');
     if (fallbackSrc) showImage(fallbackSrc);
   };
 })();

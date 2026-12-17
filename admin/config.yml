@@ -280,8 +280,6 @@ collections:
           - { label: "الصورة الشخصية", name: "profile_image", widget: "image", required: false }
           - { label: "تشغيل خلفية المظلات المتحركة", name: "hero_video", widget: "boolean", default: true, required: false }
           - { label: "صورة الخلفية عند إيقاف المظلات المتحركة", name: "hero_bg_image", widget: "image", required: false }
-          - { label: "الموقع الجغرافي (EN)", name: "heroLocation_en", widget: "string" }
-          - { label: "الموقع الجغرافي (عربي)", name: "heroLocation_ar", widget: "string" }
           - { label: "البريد الإلكتروني", name: "email", widget: "string" }
           - { label: "رقم الواتساب (مثال: 966597261191)", name: "whatsapp", widget: "string" }
           - { label: "رابط لينكد إن", name: "linkedin", widget: "string" }
