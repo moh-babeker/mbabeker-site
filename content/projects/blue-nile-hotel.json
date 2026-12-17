@@ -1,0 +1,100 @@
+{
+  "ar": {
+    "title": "فندق ومطاعم على النيل الأزرق",
+    "slug": "blue-nile-hotel",
+    "category": "arch",
+    "order": 6,
+    "published": true,
+    "year": "2022",
+    "cover": "/public/images/projects/blue-nile-hotel/cover-waterfront.webp",
+    "client": "جهة غير مصرح بها",
+    "location": "الخرطوم، السودان",
+    "summary": "فندق خمس نجوم على النيل: برج أبيض معاصر، وقاعات ومطاعم بلون التراب تستلهم القرى النيلية.",
+    "body": "> **فندق خمس نجوم ومطاعم — مقترح تصميمي**\n\nيجمع المشروع عمارتين على ضفة واحدة: برجاً معاصراً يلتقط إطلالة النيل، وقرية من المطاعم تستعيد بساطة البناء المحلي ودفئه.\n\n- **234** غرفة و**39** جناحاً\n- قاعات تتسع الكبرى منها لـ**800** شخص\n- نادٍ صحي ومسبح داخلي، ومطاعم في أعلى البرج",
+    "gallery": [
+      {
+        "img": "/public/images/projects/blue-nile-hotel/aerial.webp",
+        "size": "wide",
+        "caption": "برج على النيل وقرية عند قدميه",
+        "text": "يقف البرج على الضفة فتنفتح غرفه على الماء، وتتأخر قاعات المؤتمرات نحو الشارع، فلا تتقاطع حركة روادها مع حركة النزلاء. وعلى الأرض المجاورة تصطف المطاعم في كتل منخفضة حول فناء مفتوح."
+      },
+      {
+        "img": "/public/images/projects/blue-nile-hotel/main-facade.webp",
+        "size": "wide",
+        "caption": "واجهة متكسّرة تحت مظلة واحدة",
+        "text": "تنكسر الواجهة في وحدات متعرجة من الخرسانة المسلحة بالألياف الزجاجية، تميل معها النوافذ نحو النيل وتظلّل بعضها بعضاً. وتحمل المظلة العلوية الألواح الشمسية، وتوجّه الرياح إلى توربينات صغيرة لتوليد الطاقة."
+      },
+      {
+        "img": "/public/images/projects/blue-nile-hotel/restaurant-terrace.webp",
+        "size": "side",
+        "caption": "روح القرية النيلية",
+        "text": "جدران ترابية الملمس وكتل متقاربة وعرائش خشبية، تستعيد بساطة القرى السكنية على النيل في ممشى للمطاعم والمقاهي."
+      },
+      {
+        "img": "/public/images/projects/blue-nile-hotel/approach.webp",
+        "size": "side",
+        "caption": "حوار بين مادتين",
+        "text": "على طريق الوصول يتقابل بياض البرج المعاصر مع لون التراب في القاعات والمطاعم، فيُقرأ المشروع تكويناً واحداً بلغتين."
+      },
+      {
+        "img": "/public/images/projects/blue-nile-hotel/plan-ground.webp",
+        "size": "wide",
+        "caption": "الطابق الأرضي",
+        "text": "بهو مركزي يربط جناحين: القاعات بمدخلها المستقل، والفندق الذي ينتهي بصالات الطعام والجلوس المطلة على النيل."
+      },
+      {
+        "img": "/public/images/projects/blue-nile-hotel/plan-typical.webp",
+        "size": "medium",
+        "caption": "طابق الغرف: فناء يتنفّس",
+        "text": "تلتف الغرف حول فناء داخلي يسحب الهواء الساخن إلى أعلى، فيخفّف الحمل على التبريد ويُدخل الضوء إلى قلب المبنى."
+      }
+    ],
+    "seo_description": "مقترح تصميمي لفندق خمس نجوم ومطاعم على النيل الأزرق في الخرطوم، من تصميم المعماري محمد بابكر: 234 غرفة و39 جناحاً، وواجهة متعرجة، وفناء داخلي للتهوية الطبيعية."
+  },
+  "en": {
+    "title": "Blue Nile Hotel & Restaurants",
+    "client": "Undisclosed client",
+    "location": "Khartoum, Sudan",
+    "summary": "A five-star hotel on the Nile: a white contemporary tower beside earth-toned halls and restaurants inspired by Nile villages.",
+    "body": "> **Five-star hotel and restaurants — design proposal**\n\nThe project brings two architectures together on one riverbank: a contemporary tower that captures the Nile view, and a village of restaurants that recalls the simplicity and warmth of local building.\n\n- **234** rooms and **39** suites\n- Conference halls, the largest seating **800**\n- Fitness centre, indoor pool and rooftop restaurants",
+    "gallery": [
+      {
+        "img": "/public/images/projects/blue-nile-hotel/aerial.webp",
+        "size": "wide",
+        "caption": "A tower on the Nile, a village at its feet",
+        "text": "The tower stands on the bank so its rooms open to the water, while the conference halls step back toward the street, keeping their visitors apart from hotel guests. On the neighbouring plot, restaurants line up as low volumes around an open court."
+      },
+      {
+        "img": "/public/images/projects/blue-nile-hotel/main-facade.webp",
+        "size": "wide",
+        "caption": "A folded façade under one canopy",
+        "text": "The façade folds into zigzag units of glass-fibre reinforced concrete, turning the windows toward the Nile and letting them shade one another. The canopy above carries solar panels and channels the wind to small turbines that generate power."
+      },
+      {
+        "img": "/public/images/projects/blue-nile-hotel/restaurant-terrace.webp",
+        "size": "side",
+        "caption": "The spirit of a Nile village",
+        "text": "Earth-textured walls, close-set volumes and timber pergolas recall the simplicity of Nile villages along a promenade of restaurants and cafés."
+      },
+      {
+        "img": "/public/images/projects/blue-nile-hotel/approach.webp",
+        "size": "side",
+        "caption": "A dialogue of two materials",
+        "text": "Along the approach, the white contemporary tower meets the earthen tones of the halls and restaurants, so the project reads as one composition in two languages."
+      },
+      {
+        "img": "/public/images/projects/blue-nile-hotel/plan-ground.webp",
+        "size": "wide",
+        "caption": "Ground floor",
+        "text": "A central lobby links two wings: the conference halls with their own entrance, and the hotel, which ends in dining and lounge spaces overlooking the Nile."
+      },
+      {
+        "img": "/public/images/projects/blue-nile-hotel/plan-typical.webp",
+        "size": "medium",
+        "caption": "Guest floor: a courtyard that breathes",
+        "text": "Rooms wrap around an inner courtyard that draws hot air upward, easing the cooling load and bringing daylight into the heart of the building."
+      }
+    ],
+    "seo_description": "Design proposal for a five-star hotel and restaurants on the Blue Nile in Khartoum by architect Mohammed Babeker: 234 rooms, 39 suites, a folded façade and a naturally ventilated inner courtyard."
+  }
+}
