@@ -23,12 +23,6 @@
       "name_ar": "المسابقات والابتكارات",
       "name_en": "Competitions & Innovations",
       "parent": ""
-    },
-    {
-      "key": "healthcare",
-      "name_ar": "مبانٍ صحية",
-      "name_en": "Healthcare",
-      "parent": "arch"
     }
   ]
 }
