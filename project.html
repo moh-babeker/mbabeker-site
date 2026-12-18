@@ -100,12 +100,27 @@
         function videoHTML(g, alt) {
             const u = x => Site.esc(modelUrl(x));
             const small = g.video_mobile ? `<source src="${u(g.video_mobile)}" type="video/mp4" media="(max-width: 900px)">` : '';
+            const ar = currentLang === 'ar';
             return `<div class="pvid"><video controls playsinline preload="none" controlslist="nodownload noplaybackrate" disablepictureinpicture
-                ${g.img ? `poster="${Site.esc(Site.fixImgUrl(g.img))}"` : ''} aria-label="${alt}">${small}<source src="${u(g.video)}" type="video/mp4"></video></div>`;
+                ${g.img ? `poster="${Site.esc(Site.fixImgUrl(g.img))}"` : ''} aria-label="${alt}">${small}<source src="${u(g.video)}" type="video/mp4"></video>
+                <div class="pvid-ui" dir="ltr">
+                    <button type="button" class="pvid-skip" data-skip="-10" aria-label="${ar ? 'رجوع 10 ثوانٍ' : 'Back 10 seconds'}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V1L7 6l5 5V7a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z"/><text x="12" y="16.2" text-anchor="middle">10</text></svg></button>
+                    <button type="button" class="pvid-play" aria-label="${ar ? 'تشغيل' : 'Play'}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.75 5L18.25 12L5.75 19z"/></svg></button>
+                    <button type="button" class="pvid-skip" data-skip="10" aria-label="${ar ? 'تقدّم 10 ثوانٍ' : 'Forward 10 seconds'}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V1l5 5-5 5V7a6 6 0 1 0 6 6h2a8 8 0 1 1-8-8z"/><text x="12" y="16.2" text-anchor="middle">10</text></svg></button>
+                </div></div>`;
         }
         function initVideos(root) {
             root.querySelectorAll('.pvid video').forEach(v => {
+                const box = v.closest('.pvid');
                 v.addEventListener('contextmenu', ev => ev.preventDefault());
+                const sync = () => { box.classList.toggle('playing', !v.paused && !v.ended); if (!v.paused || v.currentTime > 0) box.classList.add('started'); };
+                ['play', 'pause', 'ended', 'seeked'].forEach(t => v.addEventListener(t, sync));
+                box.querySelector('.pvid-play').addEventListener('click', () => v.play());
+                box.querySelectorAll('.pvid-skip').forEach(b => b.addEventListener('click', ev => {
+                    ev.stopPropagation();
+                    const d = Number(b.dataset.skip);
+                    v.currentTime = Math.max(0, Math.min((v.duration || 0) - 0.1, v.currentTime + d));
+                }));
                 // إيقاف أي فيلم آخر عند تشغيل فيلم
                 v.addEventListener('play', () => root.querySelectorAll('.pvid video').forEach(o => o !== v && o.pause()));
             });

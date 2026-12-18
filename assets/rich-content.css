@@ -137,3 +137,22 @@ body { font-family: 'Plus Jakarta Sans', 'Tajawal', sans-serif; }
 .gal-text.cols2 li::before { width: 1.05rem; height: 1.05rem; font-size: .56rem; }
 @media (min-width: 768px) { .gal-text.cols2 ol { gap: .4rem 2rem; } .gal-text.cols2 li { font-size: .78rem; gap: .5rem; } .gal-text.cols2 li::before { width: 1.15rem; height: 1.15rem; font-size: .6rem; } }
 .gal-text.cols2 ol { align-items: start; }
+
+/* أزرار الفيلم: تشغيل في الوسط بالأزرق، ورجوع وتقدّم 10 ثوانٍ */
+.pvid { position: relative; }
+.pvid video::-webkit-media-controls-overlay-play-button { display: none; }
+.pvid-ui { position: absolute; inset: 0 0 3.2rem 0; display: flex; align-items: center; justify-content: center; gap: clamp(1.2rem, 6vw, 3.5rem); pointer-events: none; transition: opacity .25s; }
+.pvid-ui button { pointer-events: auto; border: 0; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; }
+.pvid-play { width: clamp(3.6rem, 9vw, 5rem); height: clamp(3.6rem, 9vw, 5rem); background: #0ea5e9; box-shadow: 0 8px 30px rgba(14,165,233,.45); transition: transform .2s, background .2s; }
+.pvid-play:hover { background: #38bdf8; transform: scale(1.06); }
+.pvid-play svg { width: 56%; height: 56%; fill: #fff; display: block; }
+.pvid-skip { width: clamp(2.6rem, 6vw, 3.3rem); height: clamp(2.6rem, 6vw, 3.3rem); background: rgba(2,6,23,.55); backdrop-filter: blur(4px); color: #fff; visibility: hidden; }
+.pvid-skip:hover { background: rgba(14,165,233,.85); }
+.pvid-skip svg { width: 62%; height: 62%; fill: #fff; }
+.pvid-skip text { font: 700 6.2px system-ui, sans-serif; fill: #fff; }
+.pvid.started .pvid-skip { visibility: visible; }
+.pvid.playing .pvid-ui { opacity: 0; }
+.pvid.playing .pvid-play { pointer-events: none; }
+.pvid.playing:hover .pvid-ui { opacity: 1; }
+.pvid.playing:hover .pvid-play { opacity: 0; }
+@media (hover: none) { .pvid.playing .pvid-ui { display: none; } }
