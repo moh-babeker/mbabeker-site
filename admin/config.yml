@@ -130,6 +130,15 @@ collections:
             media_folder: "/public/videos"
             public_folder: "/public/videos"
             hint: "نسخة أصغر تُعرض على الشاشات الصغيرة"
+          - label: "شكل القائمة المرقّمة في النص"
+            name: "list_cols"
+            widget: "select"
+            i18n: duplicate
+            required: false
+            default: ""
+            options:
+              - { label: "تلقائي", value: "" }
+              - { label: "بند في السطر على الهاتف، وبندان على الحاسوب (أرقام دائرية)", value: "pairs" }
           - label: "حجم الصورة في المعرض"
             name: "size"
             widget: "select"

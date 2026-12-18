@@ -193,7 +193,7 @@
                 return `<figure class="gal-${size}">
                     ${img}
                     ${caption}
-                    ${text ? `<div class="gal-text rich-content${longText ? ' cols' : ''}">${text}</div>` : ''}
+                    ${text ? `<div class="gal-text rich-content${g.list_cols === 'pairs' ? ' cols2' : longText ? ' cols' : ''}">${text}</div>` : ''}
                 </figure>`;
             }).join('');
         }

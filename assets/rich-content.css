@@ -121,3 +121,19 @@ body { font-family: 'Plus Jakarta Sans', 'Tajawal', sans-serif; }
 /* فيلم المشروع */
 .pvid { border-radius: 1rem; overflow: hidden; border: 1px solid rgb(30 41 59); background: #000; }
 .pvid video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; }
+
+/* قائمة مرقّمة: بند في كل سطر على الهاتف، وبندان في السطر على الشاشات الأكبر */
+.gal-text.cols2 ol { display: grid; grid-template-columns: 1fr; gap: .55rem 2rem; padding: 0; list-style: none; counter-reset: n; }
+.gal-text.cols2 li { counter-increment: n; display: flex; gap: .6rem; align-items: baseline; margin: 0; }
+.gal-text.cols2 li::before { content: counter(n); flex: none; width: 1.45rem; height: 1.45rem; border-radius: 999px; background: #1e293b; color: #fff; border: 1.5px solid #fff;
+  font-size: .72rem; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; transform: translateY(.2rem); }
+@media (min-width: 768px) { .gal-text.cols2 ol { grid-template-columns: 1fr 1fr; } }
+.gal-text.cols2 ol { gap: .35rem 2rem; }
+.gal-text.cols2 li { font-size: .7rem; line-height: 1.5; color: rgb(148 163 184); gap: .5rem; }
+.gal-text.cols2 li::before { width: 1.15rem; height: 1.15rem; font-size: .6rem; border-width: 1px; transform: translateY(.15rem); opacity: .9; }
+@media (min-width: 768px) { .gal-text.cols2 li { font-size: .78rem; } }
+.gal-text.cols2 ol { grid-template-columns: 1fr 1fr; gap: .35rem .9rem; }
+.gal-text.cols2 li { font-size: .66rem; gap: .35rem; }
+.gal-text.cols2 li::before { width: 1.05rem; height: 1.05rem; font-size: .56rem; }
+@media (min-width: 768px) { .gal-text.cols2 ol { gap: .4rem 2rem; } .gal-text.cols2 li { font-size: .78rem; gap: .5rem; } .gal-text.cols2 li::before { width: 1.15rem; height: 1.15rem; font-size: .6rem; } }
+.gal-text.cols2 ol { align-items: start; }

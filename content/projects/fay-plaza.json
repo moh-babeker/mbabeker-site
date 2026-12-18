@@ -9,22 +9,29 @@
     "cover": "/public/images/projects/fay-plaza/cover.webp",
     "client": "",
     "location": "شارع الثميري، الرياض",
-    "summary": "أنسنة الفراغ الحضري: ساحة عامة مظللة في الرياض، تتفتح مظلاتها كوردة الطائف نهاراً وتضيء ليلاً.",
-    "body": "> **ساحة عامة وتنسيق موقع — مشروع مفاهيمي**\n\nفي قلب الرياض، تتحول أرض حارّة فارغة بين المحلات إلى مكان يستحق البقاء فيه: ظل وماء وجلسات وموسيقى.\n\n- مساحة **7,292 م²** (95 × 104 م)\n- مظلات وردة الطائف تتفتح وتنطوي\n- **19** جناحاً للطعام والمجالس، ونافورة تفاعلية، ومنطقة للأطفال",
+    "summary": "أنسنة الفراغ الحضري: ساحة عامة في الرياض، تنفتح مظلاتها المستوحاة من وردة الطائف نهاراً لتظلّل، وتنغلق ليلاً لتضيء كالفانوس.",
+    "body": "> **ساحة عامة وتنسيق موقع**\n\nفي قلب الرياض، تتحول أرض حارّة فارغة بين المحلات إلى مكان يستحق البقاء فيه: ظل وماء وجلسات وموسيقى.\n\n- مساحة **7,292 م²** (95 × 104 م)\n- مظلات مستوحاة من وردة الطائف، تنفتح نهاراً لتظلّل وتنغلق ليلاً لتضيء كالفانوس\n- **19** جناحاً للطعام والمجالس، ونافورة أرضية تفاعلية، ومنطقة للأطفال",
     "gallery": [
       {
         "img": "/public/images/projects/fay-plaza/film-poster.webp",
-        "video": "/public/videos/fay-film-1080.mp4",
-        "video_mobile": "/public/videos/fay-film-720.mp4",
         "size": "wide",
         "caption": "فيلم المشروع",
-        "text": "جولة في الساحة من الأرض الفارغة إلى الحياة فيها ليلاً ونهاراً."
+        "text": "جولة في الساحة من الأرض الفارغة إلى الحياة فيها ليلاً ونهاراً.",
+        "video": "/public/videos/fay-film-1080.mp4",
+        "video_mobile": "/public/videos/fay-film-720.mp4"
       },
       {
-        "img": "/public/images/projects/fay-plaza/plan-render.webp",
+        "img": "/public/images/projects/fay-plaza/site-plan-numbered.webp",
+        "size": "medium",
+        "caption": "من فراغ ميت إلى ساحة حضرية عامة",
+        "text": "أرض مكشوفة بين المحلات التجارية، بلا ظل ولا جلسة ولا سبب للبقاء، تتحول إلى ساحة حضرية عامة على مساحة 7,292 م²: مظلات تنفتح نهاراً لتظلّل وتنغلق ليلاً لتضيء كالفانوس، ونافورة تفاعلية تلطّف الجو، وجلسات مستوحاة من نسيج السدو.\n\n1. أجنحة الطعام والمجالس\n2. الممشى الشرقي ومجالسه\n3. منطقة الأطفال والقلعة الرملية\n4. نافورة أرضية تفاعلية\n5. بستان وردة الطائف\n6. صفوف جلسات السدو\n7. ركن الموسيقى وعزف العود\n8. المجلس الغربي",
+        "list_cols": "pairs"
+      },
+      {
+        "img": "/public/images/projects/fay-plaza/site-analysis.webp",
         "size": "wide",
-        "caption": "من فراغ ميت إلى غرفة عامة",
-        "text": "أرض مكشوفة بين المحلات التجارية، بلا ظل ولا جلسة ولا سبب للبقاء. يحوّلها التصميم إلى ساحة مظللة على مساحة 7,292 م²: مظلات تتفتح نهاراً وتنطوي ليلاً كبراعم مضيئة، ونافورة تلطّف قلب الساحة، وجلسات مستوحاة من نسيج السدو."
+        "caption": "تحليل الموقع",
+        "text": "مناخ حار وجاف يقارب متوسط العظمى فيه 43°م في يوليو، وشمس صيف شبه عمودية، فالظل يجب أن يأتي من الأعلى. وتدفئ شمس الشتاء المنخفضة الجلسات من الجنوب، وتخفّف النباتات والجلسات ضوضاء الشوارع الثلاثة، فيما تغذي المحلات على الحافة الشمالية الساحة بالزوار."
       },
       {
         "img": "/public/images/projects/fay-plaza/design-concept.webp",
@@ -36,19 +43,25 @@
         "img": "/public/images/projects/fay-plaza/umbrella-technical.webp",
         "size": "wide",
         "caption": "مظلة وردة الطائف",
-        "text": "اثنا عشر ذراعاً تحمل ألواحاً مثقّبة بالمثلثات، تتفتح بقطر 5 م وتنطوي إلى الأعلى كالبرعم بطوق منزلق على الصاري."
+        "text": "اثنا عشر ذراعاً تحمل ألواحاً مثقّبة بمثلثات مستوحاة من الهوية النجدية، تنفتح بقطر 5 م لتظلّل، وتنغلق إلى الأعلى كالبرعم بطوق منزلق على الصاري."
       },
       {
         "img": "/public/images/projects/fay-plaza/umbrella-night.webp",
         "size": "side",
         "caption": "ضوء ينطوي مع الأذرع",
-        "text": "إضاءة دافئة غائرة داخل الأذرع، تتحرك مع الطي فتتحول المظلة ليلاً إلى فانوس."
+        "text": "إضاءة دافئة غائرة داخل الأذرع، تتحرك مع الطي فتضيء المظلة ليلاً كالفانوس."
       },
       {
-        "img": "/public/images/projects/fay-plaza/shade-analysis.webp",
+        "img": "/public/images/projects/fay-plaza/plaza-experience.webp",
         "size": "wide",
-        "caption": "الظل بالأرقام",
-        "text": "في يوم من أيام يوليو، يرتفع الظل على الساحة من 0% إلى نحو 27% ظهراً، ومن 7% إلى نحو 48% عصراً. أرقام تقديرية من النموذج ثلاثي الأبعاد."
+        "caption": "تجربة الساحة",
+        "text": "لحظات متعددة في ساحة واحدة: الطعام والمجالس تحت الأجنحة، ولعب الأطفال في القلعة الرملية، والمساء عند مظلات الأطفال، والجلوس في ظل صفوف السدو، والنافورة التفاعلية، وعزف العود تحت مظلة وردة الطائف."
+      },
+      {
+        "img": "/public/images/projects/fay-plaza/section-day.webp",
+        "size": "wide",
+        "caption": "القطاع العرضي نهاراً",
+        "text": "من الشارع الغربي إلى الشارع الشرقي عبر خطّي العبور، على امتداد 95 م: المجلس الغربي، ثم منطقة الأطفال، ثم الماء والتجمع في القلب، ثم بستان الورد ومجلس السدو."
       },
       {
         "img": "/public/images/projects/fay-plaza/day.webp",
@@ -65,7 +78,7 @@
       {
         "img": "/public/images/projects/fay-plaza/fountain.webp",
         "size": "half",
-        "caption": "نافورة أرضية يلعب الأطفال بين نوافيرها",
+        "caption": "نافورة أرضية تفاعلية يلعب الأطفال بين نوافيرها",
         "text": ""
       },
       {
@@ -75,34 +88,41 @@
         "text": ""
       },
       {
-        "img": "/public/images/projects/fay-plaza/plaza-elements.webp",
+        "img": "/public/images/projects/fay-plaza/materials-planting.webp",
         "size": "wide",
-        "caption": "وحدات تصنع الساحة",
-        "text": "مظلتان قماشيتان فوق قلعة رملية للأطفال، وصفوف جلسات السدو، وتسعة عشر جناحاً للطعام والمجالس تحت أسقف من الجريد، ونافورة جافة بثلاثة فصوص."
+        "caption": "المواد والنباتات",
+        "text": "لوحة دافئة تناسب البيئة الصحراوية: تيراكوتا مثقّبة، وبلاط حجري سداسي، وبازلت وماء، وحديد مطلي أحمر، وشرائح خشبية. ونباتات محلية ومتكيفة مع الصحراء، تُروى بالتنقيط، واختيرت للظل والرائحة وقلة استهلاك الماء."
       }
     ],
-    "seo_description": "ساحة فَيء في الرياض، من تصميم المعماري محمد بابكر: ساحة عامة مظللة بمظلات مستوحاة من وردة الطائف، وجلسات من نسيج السدو، ونافورة تفاعلية."
+    "seo_description": "ساحة فَيء في الرياض، من تصميم المعماري محمد بابكر: ساحة عامة بمظلات مستوحاة من وردة الطائف، وجلسات من نسيج السدو، ونافورة أرضية تفاعلية."
   },
   "en": {
     "title": "Fay' Plaza",
     "client": "",
     "location": "Al-Thumairi St, Riyadh",
-    "summary": "Humanizing the urban void: a shaded public plaza in Riyadh whose umbrellas bloom like the Taif rose by day and glow at night.",
-    "body": "> **Public plaza and landscape — concept project**\n\nIn the heart of Riyadh, a hot, empty plot between shops becomes a place worth staying in: shade, water, seating and music.\n\n- **7,292 m²** (95 × 104 m)\n- Taif Rose umbrellas that open and fold\n- **19** dining and majlis pavilions, an interactive fountain and a children’s area",
+    "summary": "Humanizing the urban void: a public plaza in Riyadh whose umbrellas, inspired by the Taif rose, open by day to give shade and close at night to glow like lanterns.",
+    "body": "> **Public plaza and landscape**\n\nIn the heart of Riyadh, a hot, empty plot between shops becomes a place worth staying in: shade, water, seating and music.\n\n- **7,292 m²** (95 × 104 m)\n- Umbrellas inspired by the Taif rose, opening by day for shade and closing at night to glow like lanterns\n- **19** dining and majlis pavilions, an interactive ground fountain and a children’s area",
     "gallery": [
       {
         "img": "/public/images/projects/fay-plaza/film-poster.webp",
-        "video": "/public/videos/fay-film-1080.mp4",
-        "video_mobile": "/public/videos/fay-film-720.mp4",
         "size": "wide",
         "caption": "Project film",
-        "text": "A walk through the plaza, from the empty plot to life in it by day and night."
+        "text": "A walk through the plaza, from the empty plot to life in it by day and night.",
+        "video": "/public/videos/fay-film-1080.mp4",
+        "video_mobile": "/public/videos/fay-film-720.mp4"
       },
       {
-        "img": "/public/images/projects/fay-plaza/plan-render.webp",
+        "img": "/public/images/projects/fay-plaza/site-plan-numbered.webp",
+        "size": "medium",
+        "caption": "From a dead gap to a public urban plaza",
+        "text": "An exposed plot between shops, with no shade, no seating and no reason to stay, becomes a public urban plaza of 7,292 m²: umbrellas that open by day to give shade and close at night to glow like lanterns, an interactive fountain that cools the air, and seating drawn from Sadu weaving.\n\n1. Dining & majlis pavilions\n2. East walk majlis units\n3. Children's play & sand fort\n4. Interactive ground fountain\n5. Taif Rose grove & Sadu majlis\n6. Sadu seating rows\n7. Music corner & live oud\n8. West majlis",
+        "list_cols": "pairs"
+      },
+      {
+        "img": "/public/images/projects/fay-plaza/site-analysis.webp",
         "size": "wide",
-        "caption": "From a dead gap to a public room",
-        "text": "An exposed plot between shops, with no shade, no seating and no reason to stay. The design turns it into a shaded plaza of 7,292 m²: umbrellas that open by day and fold into lit buds at night, a fountain that cools the centre, and seating drawn from Sadu weaving."
+        "caption": "Site analysis",
+        "text": "A hot, dry climate with July highs averaging about 43°C, and a near-vertical summer sun, so shade must come from above. The low winter sun warms the seating from the south, planting and seating buffer the noise of three busy streets, and the shops on the north edge feed the plaza with visitors."
       },
       {
         "img": "/public/images/projects/fay-plaza/design-concept.webp",
@@ -114,19 +134,25 @@
         "img": "/public/images/projects/fay-plaza/umbrella-technical.webp",
         "size": "wide",
         "caption": "The Taif Rose umbrella",
-        "text": "Twelve ribs carry triangle-perforated panels, opening to a 5 m span and folding upward into a bud by a collar that slides along the mast."
+        "text": "Twelve ribs carry panels perforated with triangles drawn from Najdi identity, opening to a 5 m span to give shade and closing upward into a bud by a collar that slides along the mast."
       },
       {
         "img": "/public/images/projects/fay-plaza/umbrella-night.webp",
         "size": "side",
         "caption": "Light that folds",
-        "text": "Warm light recessed in the ribs moves with the fold, turning the umbrella into a lantern at night."
+        "text": "Warm light recessed in the ribs moves with the fold, so the umbrella glows like a lantern at night."
       },
       {
-        "img": "/public/images/projects/fay-plaza/shade-analysis.webp",
+        "img": "/public/images/projects/fay-plaza/plaza-experience.webp",
         "size": "wide",
-        "caption": "Shade in numbers",
-        "text": "On a July day, shade on the plaza rises from 0% to about 27% at noon, and from 7% to about 48% in the afternoon. Estimated from the 3D model."
+        "caption": "The plaza experience",
+        "text": "Many moments in one plaza: dining and majlis under the pavilions, children playing in the sand fort, evenings at the children's fans, sitting in the shade of the Sadu rows, the interactive fountain, and live oud under the Taif Rose umbrella."
+      },
+      {
+        "img": "/public/images/projects/fay-plaza/section-day.webp",
+        "size": "wide",
+        "caption": "Cross section by day",
+        "text": "From the west street to the east street through the two crossings, across 95 m: the west majlis, the children's play area, water and gathering at the heart, then the rose grove and Sadu majlis."
       },
       {
         "img": "/public/images/projects/fay-plaza/day.webp",
@@ -143,7 +169,7 @@
       {
         "img": "/public/images/projects/fay-plaza/fountain.webp",
         "size": "half",
-        "caption": "A ground fountain children run through",
+        "caption": "An interactive ground fountain children run through",
         "text": ""
       },
       {
@@ -153,12 +179,12 @@
         "text": ""
       },
       {
-        "img": "/public/images/projects/fay-plaza/plaza-elements.webp",
+        "img": "/public/images/projects/fay-plaza/materials-planting.webp",
         "size": "wide",
-        "caption": "The modules that make the plaza",
-        "text": "Two fabric fans over a children’s sand fort, Sadu seating rows, nineteen dining and majlis pavilions under palm-frond roofs, and a dry three-lobed fountain."
+        "caption": "Materials and planting",
+        "text": "A warm, desert-adapted palette: perforated terracotta, hexagonal stone paving, basalt and water, red powder-coated steel and timber slats. Native and desert-adapted species, drip irrigated, chosen for shade, scent and low water use."
       }
     ],
-    "seo_description": "Fay' Plaza in Riyadh by architect Mohammed Babeker: a shaded public plaza with umbrellas inspired by the Taif rose, Sadu-woven seating and an interactive fountain."
+    "seo_description": "Fay' Plaza in Riyadh by architect Mohammed Babeker: a public plaza with umbrellas inspired by the Taif rose, Sadu-woven seating and an interactive ground fountain."
   }
 }
