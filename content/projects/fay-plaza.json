@@ -18,7 +18,8 @@
         "caption": "فيلم المشروع",
         "text": "جولة في الساحة من الأرض الفارغة إلى الحياة فيها ليلاً ونهاراً.",
         "video": "/public/videos/fay-film-1080.mp4",
-        "video_mobile": "/public/videos/fay-film-720.mp4"
+        "video_mobile": "/public/videos/fay-film-720.mp4",
+        "video_length": "1:32"
       },
       {
         "img": "/public/images/projects/fay-plaza/site-plan-numbered.webp",
@@ -109,7 +110,8 @@
         "caption": "Project film",
         "text": "A walk through the plaza, from the empty plot to life in it by day and night.",
         "video": "/public/videos/fay-film-1080.mp4",
-        "video_mobile": "/public/videos/fay-film-720.mp4"
+        "video_mobile": "/public/videos/fay-film-720.mp4",
+        "video_length": "1:32"
       },
       {
         "img": "/public/images/projects/fay-plaza/site-plan-numbered.webp",

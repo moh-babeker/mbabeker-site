@@ -122,6 +122,7 @@ collections:
             media_folder: "/public/videos"
             public_folder: "/public/videos"
             hint: "يظهر مشغّل فيلم بدل الصورة، والصورة تصبح غلافه. لا يُنزَّل الفيلم إلا عند الضغط على تشغيل. يُفضَّل ألا يتجاوز 25 ميغابايت"
+          - { label: "مدة الفيلم (مثل 1:32) — اختياري", name: "video_length", widget: "string", i18n: duplicate, required: false, hint: "تظهر في الشريط السفلي قبل التشغيل على الآيفون" }
           - label: "نسخة الفيلم للهاتف (mp4) — اختياري"
             name: "video_mobile"
             widget: "file"

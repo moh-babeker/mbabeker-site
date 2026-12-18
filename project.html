@@ -105,9 +105,10 @@
                 ${g.img ? `poster="${Site.esc(Site.fixImgUrl(g.img))}"` : ''} aria-label="${alt}">${small}<source src="${u(g.video)}" type="video/mp4"></video>
                 <div class="pvid-ui" dir="ltr">
                     <button type="button" class="pvid-skip" data-skip="-10" aria-label="${ar ? 'رجوع 10 ثوانٍ' : 'Back 10 seconds'}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V1L7 6l5 5V7a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z"/><text x="12" y="16.2" text-anchor="middle">10</text></svg></button>
-                    <button type="button" class="pvid-play" aria-label="${ar ? 'تشغيل' : 'Play'}"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M12 10L25 18L12 26z"/></svg></button>
+                    <button type="button" class="pvid-play" aria-label="${ar ? 'تشغيل' : 'Play'}"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="pvTri" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e2e8f0"/></linearGradient></defs><path class="tri" d="M37.5 32L37.5 68L68.5 50Z"/></svg></button>
                     <button type="button" class="pvid-skip" data-skip="10" aria-label="${ar ? 'تقدّم 10 ثوانٍ' : 'Forward 10 seconds'}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V1l5 5-5 5V7a6 6 0 1 0 6 6h2a8 8 0 1 1-8-8z"/><text x="12" y="16.2" text-anchor="middle">10</text></svg></button>
-                </div></div>`;
+                </div>
+                <div class="pvid-bar" dir="ltr" aria-hidden="true"><span>0:00</span><i></i>${g.video_length ? `<span>${Site.esc(g.video_length)}</span>` : ''}</div></div>`;
         }
         function initVideos(root) {
             root.querySelectorAll('.pvid video').forEach(v => {
