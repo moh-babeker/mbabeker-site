@@ -174,3 +174,4 @@ body { font-family: 'Plus Jakarta Sans', 'Tajawal', sans-serif; }
   background: linear-gradient(transparent, rgba(2,6,23,.6)); color: rgba(255,255,255,.85); font: 500 .72rem/1 system-ui, sans-serif; pointer-events: none; }
 .pvid-bar i { flex: 1; height: 4px; border-radius: 4px; background: rgba(255,255,255,.45); }
 @supports (-webkit-touch-callout: none) { .pvid:not(.started) .pvid-bar { display: flex; } .pvid-ui { inset: 0; } }
+@media (max-width: 767px) { .pvid-play { width: 2.9rem; height: 2.9rem; } .pvid-skip { width: 2.3rem; height: 2.3rem; } }
