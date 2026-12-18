@@ -16,7 +16,8 @@
       "key": "interior",
       "name_ar": "تصميم داخلي",
       "name_en": "Interior Design",
-      "parent": ""
+      "parent": "",
+      "hidden": true
     },
     {
       "key": "innovation",

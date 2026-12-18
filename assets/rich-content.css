@@ -117,3 +117,7 @@ body { font-family: 'Plus Jakarta Sans', 'Tajawal', sans-serif; }
   .board .b-text1 .gal-text, .board .b-text2 .gal-text { font-size: .85rem; line-height: 1.8; }
   .board .b-text2 { position: absolute; left: 1.2%; top: 70%; width: 53.9%; margin: 0; z-index: 2; }
 }
+
+/* فيلم المشروع */
+.pvid { border-radius: 1rem; overflow: hidden; border: 1px solid rgb(30 41 59); background: #000; }
+.pvid video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; }

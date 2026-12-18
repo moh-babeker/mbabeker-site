@@ -96,6 +96,21 @@
             </div>`;
         }
 
+        // ===== فيلم المشروع: لا يُنزَّل إلا عند الضغط على تشغيل =====
+        function videoHTML(g, alt) {
+            const u = x => Site.esc(modelUrl(x));
+            const small = g.video_mobile ? `<source src="${u(g.video_mobile)}" type="video/mp4" media="(max-width: 900px)">` : '';
+            return `<div class="pvid"><video controls playsinline preload="none" controlslist="nodownload noplaybackrate" disablepictureinpicture
+                ${g.img ? `poster="${Site.esc(Site.fixImgUrl(g.img))}"` : ''} aria-label="${alt}">${small}<source src="${u(g.video)}" type="video/mp4"></video></div>`;
+        }
+        function initVideos(root) {
+            root.querySelectorAll('.pvid video').forEach(v => {
+                v.addEventListener('contextmenu', ev => ev.preventDefault());
+                // إيقاف أي فيلم آخر عند تشغيل فيلم
+                v.addEventListener('play', () => root.querySelectorAll('.pvid video').forEach(o => o !== v && o.pause()));
+            });
+        }
+
         let modelViewerLoaded = false;
         function initModels(root) {
             const viewers = root.querySelectorAll('model-viewer');
@@ -127,8 +142,8 @@
         function renderGallery(gallery, projectTitle) {
             const e = Site.esc;
             let sideIndex = 0;
-            return gallery.filter(g => g && (g.img || g.model || g.text)).map(g => {
-                if (!g.img && !g.model) {
+            return gallery.filter(g => g && (g.img || g.model || g.video || g.text)).map(g => {
+                if (!g.img && !g.model && !g.video) {
                     // قسم نصي بلا صورة
                     return `<section class="gal-wide gal-textonly">
                         ${g.caption ? `<h3 class="gal-title">${e(g.caption)}</h3>` : ''}
@@ -137,7 +152,9 @@
                 }
                 const alt = e(g.caption || projectTitle);
                 let img;
-                if (g.model) {
+                if (g.video) {
+                    img = videoHTML(g, alt);
+                } else if (g.model) {
                     // نموذج ثلاثي الأبعاد قابل للتدوير والتقريب
                     img = model3dHTML(g.model, alt);
                 } else {
@@ -228,6 +245,7 @@
                 </div>` : ''}
             `;
             initModels(box);
+            initVideos(box);
         }
 
         function switchLanguage(lang, remember = true) {

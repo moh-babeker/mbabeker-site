@@ -114,6 +114,22 @@ collections:
             media_folder: "/public/models"
             public_folder: "/public/models"
             hint: "ارفع ملف glb ليظهر نموذج يدوّره الزائر بدل الصورة. يُفضَّل ألا يتجاوز حجمه 5–8 ميغابايت"
+          - label: "فيلم (mp4) — اختياري"
+            name: "video"
+            widget: "file"
+            i18n: duplicate
+            required: false
+            media_folder: "/public/videos"
+            public_folder: "/public/videos"
+            hint: "يظهر مشغّل فيلم بدل الصورة، والصورة تصبح غلافه. لا يُنزَّل الفيلم إلا عند الضغط على تشغيل. يُفضَّل ألا يتجاوز 25 ميغابايت"
+          - label: "نسخة الفيلم للهاتف (mp4) — اختياري"
+            name: "video_mobile"
+            widget: "file"
+            i18n: duplicate
+            required: false
+            media_folder: "/public/videos"
+            public_folder: "/public/videos"
+            hint: "نسخة أصغر تُعرض على الشاشات الصغيرة"
           - label: "حجم الصورة في المعرض"
             name: "size"
             widget: "select"
@@ -167,6 +183,7 @@ collections:
             fields:
               - { label: "الاسم (عربي)", name: "name_ar", widget: "string" }
               - { label: "الاسم (English)", name: "name_en", widget: "string" }
+              - { label: "إخفاء التبويب مؤقتاً", name: "hidden", widget: "boolean", default: false, required: false, hint: "فعّله لإخفاء التبويب من الموقع دون حذفه" }
               - label: "المعرّف"
                 name: "key"
                 widget: "string"

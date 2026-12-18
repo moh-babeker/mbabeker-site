@@ -632,7 +632,7 @@
                 if (innovationsRes && innovationsRes.ok) siteData.innovations = await innovationsRes.json();
                 if (projectsRes && projectsRes.ok) siteData.projects = await projectsRes.json();
                 if (credentialsRes && credentialsRes.ok) siteData.credentials = await credentialsRes.json();
-                if (categoriesRes && categoriesRes.ok) siteData.categories = ((await categoriesRes.json()).items || []).filter(c => c && c.key);
+                if (categoriesRes && categoriesRes.ok) siteData.categories = ((await categoriesRes.json()).items || []).filter(c => c && c.key && !c.hidden);
                 if (articlesRes && articlesRes.ok) siteData.articles = await articlesRes.json();
                 if (pagesRes && pagesRes.ok) siteData.pages = await pagesRes.json();
 
