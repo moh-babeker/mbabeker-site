@@ -1,6 +1,6 @@
 {
-  "badge_en": "CONSULTANCY OVERVIEW",
-  "badge_ar": "نبذة استشارية",
+  "badge_en": "PROFESSIONAL OVERVIEW",
+  "badge_ar": "نبذة مهنية",
   "heading_en": "Merging Architectural Innovation with Urban Humanization",
   "heading_ar": "دمج الابتكار المعماري مع الاستدامة والتخطيط الحضري",
   "desc_en": "Over 9 years of extensive experience in architectural consultancy, technical office management, and urban master planning across Saudi Arabia and the UAE. Focused on humanizing cities and transforming public domains into vibrant, sustainable ecosystems.",
@@ -9,14 +9,18 @@
   "stat1_label_en": "GCC Experience",
   "stat1_label_ar": "سنوات خبرة بالخليج",
   "stat2_num": "SCE",
-  "stat2_label_en": "Certified Consultant",
-  "stat2_label_ar": "استشاري معتمد",
+  "stat2_label_en": "Accredited Engineer",
+  "stat2_label_ar": "مهندس معتمد",
   "expertise_title_en": "Core Areas of Expertise",
   "expertise_title_ar": "مجالات الاختصاص الرئيسة",
   "expertise_list": [
     {
       "item_en": "Urban Planning & City Humanization Strategies",
       "item_ar": "التخطيط الحضري وإستراتيجيات أنسنة المدن"
+    },
+    {
+      "item_en": "Villas & Residential Architecture",
+      "item_ar": "تصميم الفلل والمشاريع السكنية"
     },
     {
       "item_en": "Architectural Design for Healthcare & Civic Facilities",
@@ -33,10 +37,7 @@
     {
       "item_en": "Building Material Innovations (Breathing Flooring)",
       "item_ar": "ابتكارات مواد البناء (الأرضيات التنفسية)"
-    },
-    {
-      "item_en": "test",
-      "item_ar": "تست"
     }
-  ]
+  ],
+  "stat1_num_ar": "+9 سنوات"
 }

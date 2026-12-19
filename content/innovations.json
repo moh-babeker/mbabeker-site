@@ -6,19 +6,9 @@
       "title_ar": "التاسوس الحضري: الأرضيات التنفسية",
       "desc_en": "An urban flooring system that cools plazas and sidewalks through evaporation and moderate reflection, tested by simulation on a real Riyadh plaza.",
       "desc_ar": "نظام أرضيات حضرية يبرد الساحات والأرصفة بالتبخير والانعكاس المعتدل، مختبَر بالمحاكاة على ساحة حقيقية في الرياض.",
-      "link_text_en": "View the innovation →",
-      "link_text_ar": "عرض الابتكار ←",
+      "link_text_en": "View the innovation",
+      "link_text_ar": "عرض الابتكار",
       "url": "/projects/breathing-flooring-system"
-    },
-    {
-      "number": "02",
-      "title_en": "Urban Humanization Studies",
-      "title_ar": "دراسات أنسنة المدن",
-      "desc_en": "Applied research papers focusing on street redesign, pedestrian prioritization, and community engagement in modern Gulf city centers.",
-      "desc_ar": "أوراق بحثية تطبيقية تركز على إعادة تصميم الشوارع وتسييد المشاة والتفاعل المجتمعي في مراكز المدن الخليجية الحديثة.",
-      "link_text_en": "Applied Study →",
-      "link_text_ar": "دراسة تطبيقية ←",
-      "url": "#"
     }
   ]
 }

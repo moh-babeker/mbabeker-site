@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mohammed Babeker | محمد بابكر — Architectural Consultant & Urban Planner</title>
-    <meta name="description" content="Mohammed Babeker (محمد بابكر) — Architectural consultant and urban planner based in Riyadh, Saudi Arabia. محمد بابكر، مهندس معماري استشاري ومخطط حضري في الرياض، المملكة العربية السعودية.">
+    <title>Mohammed Babeker | محمد بابكر — Architect & Urban Planner</title>
+    <meta name="description" content="Mohammed Babeker (محمد بابكر) — Architect and urban planner based in Riyadh, Saudi Arabia. محمد بابكر، معماري ومخطط حضري في الرياض، المملكة العربية السعودية.">
     <link rel="canonical" href="https://mbabeker.com/">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://mbabeker.com/">
     <meta property="og:title" content="Mohammed Babeker | محمد بابكر">
-    <meta property="og:description" content="Architectural Consultant & Urban Planner — مهندس معماري استشاري ومخطط حضري">
+    <meta property="og:description" content="Architect & Urban Planner — معماري ومخطط حضري">
     <meta property="og:image" content="https://mbabeker.com/assets/brand/og-image.jpg">
     <meta property="og:locale" content="en_US">
     <meta property="og:locale:alternate" content="ar_SA">
@@ -20,7 +20,7 @@
       "@type": "Person",
       "name": "Mohammed Babeker",
       "alternateName": ["محمد بابكر", "Mohamed Babeker", "M. Babeker"],
-      "jobTitle": ["Architectural Consultant", "Urban Planner", "مهندس معماري استشاري", "مخطط حضري"],
+      "jobTitle": ["Architect", "Urban Planner", "معماري", "مخطط حضري"],
       "url": "https://mbabeker.com/",
       "image": "https://mbabeker.com/assets/brand/icon-512.png",
       "email": "mailto:info@mbabeker.com",
@@ -88,7 +88,7 @@
                     <img id="profileImg" src="" alt="MOHAMMED BABEKER" class="w-full h-full object-cover">
                 </div>
                 <h3 id="txt-drawer-name" class="text-lg sm:text-xl font-extrabold tracking-wide">Mohammed Babeker</h3>
-                <p id="txt-drawer-title" class="text-sky-100 text-xs mt-1 font-medium">Architectural Consultant & Urban Planner</p>
+                <p id="txt-drawer-title" class="text-sky-100 text-xs mt-1 font-medium">Architect & Urban Planner</p>
                 <p id="txt-drawer-exp" class="text-sky-200 text-[11px] mt-0.5 font-medium">+9 Years GCC Experience</p>
             </div>
 
@@ -156,7 +156,7 @@
 
                 <!-- Job Title -->
                 <p id="txt-hero-title" class="text-[10px] sm:text-base md:text-lg font-extrabold text-sky-400 uppercase tracking-wider rtl:tracking-normal mb-5 sm:mb-8 text-glow">
-                    Architectural Consultant & Urban Planner
+                    Architect & Urban Planner
                 </p>
 
                 <!-- Action Buttons -->
@@ -424,7 +424,7 @@
                 document.getElementById('txt-about-badge').innerText = lang === 'ar' ? a.badge_ar : a.badge_en;
                 document.getElementById('txt-about-heading').innerText = lang === 'ar' ? a.heading_ar : a.heading_en;
                 document.getElementById('txt-about-desc').innerText = lang === 'ar' ? a.desc_ar : a.desc_en;
-                document.getElementById('txt-about-stat1-num').innerText = a.stat1_num || '+9 Yrs';
+                document.getElementById('txt-about-stat1-num').innerText = (lang === 'ar' ? (a.stat1_num_ar || a.stat1_num) : a.stat1_num) || '+9 Yrs';
                 document.getElementById('txt-about-stat1-label').innerText = lang === 'ar' ? a.stat1_label_ar : a.stat1_label_en;
                 document.getElementById('txt-about-stat2-num').innerText = a.stat2_num || 'SCE';
                 document.getElementById('txt-about-stat2-label').innerText = lang === 'ar' ? a.stat2_label_ar : a.stat2_label_en;
@@ -453,7 +453,7 @@
                         <div class="w-10 h-10 rounded-xl bg-sky-500/10 border border-sky-500/20 text-sky-400 flex items-center justify-center font-bold text-lg mb-5">${item.number || '01'}</div>
                         <h3 class="text-lg sm:text-xl font-bold text-white mb-2.5">${lang === 'ar' ? item.title_ar : item.title_en}</h3>
                         <p class="text-slate-400 text-xs leading-relaxed mb-4">${lang === 'ar' ? item.desc_ar : item.desc_en}</p>
-                        <a href="${item.url || '#'}" class="inline-block text-[11px] font-bold text-sky-400">${lang === 'ar' ? item.link_text_ar : item.link_text_en} &rarr;</a>
+                        <a href="${item.url || '#'}" class="inline-block text-[11px] font-bold text-sky-400">${lang === 'ar' ? item.link_text_ar : item.link_text_en} ${lang === 'ar' ? '&larr;' : '&rarr;'}</a>
                     </div>
                 `).join('');
             }
