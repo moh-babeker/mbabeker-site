@@ -13,5 +13,6 @@
   "email": "info@mbabeker.com",
   "whatsapp": "966597261191",
   "linkedin": "https://linkedin.com/in/mbabeker",
-  "cv_file": "/public/images/Mohamed_Babeker_CV_Urban_Designer.pdf"
+  "cv_file": "/public/images/Mohamed_Babeker_CV_Urban_Designer.pdf",
+  "cv_enabled": false
 }

@@ -118,7 +118,7 @@
             </div>
 
             <!-- Download CV Button -->
-            <a href="mailto:info@moh-babeker.com" id="btn-download-cv" class="block w-full py-2.5 rounded-xl border-2 border-white text-white font-extrabold hover:bg-white hover:text-sky-600 transition-all text-xs tracking-wider uppercase">
+            <a href="mailto:info@moh-babeker.com" id="btn-download-cv" style="display:none" class="block w-full py-2.5 rounded-xl border-2 border-white text-white font-extrabold hover:bg-white hover:text-sky-600 transition-all text-xs tracking-wider uppercase">
                 Download CV (PDF)
             </a>
         </div>
@@ -411,10 +411,13 @@
                         }
                     });
                 }
-                if (s.cv_file) {
-                    const cvBtn = document.getElementById('btn-download-cv');
+                const cvBtn = document.getElementById('btn-download-cv');
+                if (s.cv_file && s.cv_enabled !== false) {
                     cvBtn.href = fixImgUrl(s.cv_file);
                     cvBtn.setAttribute('target', '_blank');
+                    cvBtn.style.display = '';
+                } else {
+                    cvBtn.style.display = 'none';
                 }
             }
 
