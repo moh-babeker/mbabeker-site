@@ -165,6 +165,9 @@ collections:
             editor_components: []
             hint: "يظهر بجانب الصورة في حجم «بجانب نص»، أو تحتها في الأحجام الأخرى"
           - { label: "نص ثانٍ (للوحة المتداخلة)", name: "text2", widget: "markdown", i18n: true, required: false, minimal: true, buttons: [bold, italic, link, bulleted-list], editor_components: [] }
+      - { label: "زر واتساب أسفل الصفحة — نص الحاسوب (اختياري)", name: "access_cta", widget: "string", i18n: true, required: false, hint: "يظهر شريط أخضر ثابت أسفل الصفحة يفتح واتساب برقم الموقع" }
+      - { label: "زر واتساب — نص الهاتف المختصر", name: "access_cta_short", widget: "string", i18n: true, required: false }
+      - { label: "زر واتساب — الرسالة الجاهزة", name: "access_msg", widget: "string", i18n: true, required: false }
       - label: "وصف محركات البحث (SEO)"
         name: "seo_description"
         widget: "text"

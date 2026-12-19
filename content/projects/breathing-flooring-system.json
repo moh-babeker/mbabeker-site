@@ -8,10 +8,10 @@
     "published": true,
     "year": "2026",
     "cover": "/public/images/projects/breathing-flooring-system/cover.webp",
-    "client": "الهاكاثون الهندسي — المؤتمر الهندسي الدولي",
+    "client": "",
     "location": "الرياض، السعودية",
     "summary": "أرضٌ تتعرّق لتبرد: نظام أرضيات حضرية يحوّل الساحات الساخنة إلى أماكن تصلح للحياة في نهار الصيف.",
-    "body": "> **ابتكار هندسي — قيد التسجيل كبراءة اختراع**\n\nفي ظهيرة الصيف تمتص أرصفة المدينة وساحاتها الشمس حتى تصبح أرضاً مؤذية للمشي والانتظار. والحلول المتاحة تعالج نصف المشكلة: الإنترلوك التقليدي يخزّن الحرارة، والأسطح العاكسة تبرد لكنها تردّ الشمس نحو الناس.\n\nيبرد جسم الإنسان حين يتبخّر العرق عن جلده. ونظام التاسوس يطبّق المبدأ نفسه على الأرض: انعكاس معتدل للشمس، مع تبريد نشط بالتبخير يسحب الحرارة من السطح. ويُركَّب فوق الرصيف القائم دون هدم.\n\n- أعلى حرارة لسطح الساحة: من **69.51°م** إلى نحو **41.19°م** (تقديري)\n- متوسط حرارة السطح: من **62.7°م** للإنترلوك إلى نحو **36.5°م** (تقديري)\n- مختبَر رقمياً على ساحة حقيقية في الرياض ببرنامج ENVI-met\n- قُدّم في مسار الابتكار الهندسي بالهاكاثون الهندسي 2026\n\nالتفاصيل التقنية للنظام، من مكوّنات ومقاطع وآلية تشغيل، غير منشورة لحماية الملكية الفكرية، وتُتاح للجهات المهتمة عند الطلب عبر صفحة التواصل.",
+    "body": "> **ابتكار هندسي**\n\nفي ظهيرة الصيف تمتص أرصفة المدينة وساحاتها الشمس حتى تصبح أرضاً مؤذية للمشي والانتظار. والحلول المتاحة تعالج نصف المشكلة: الإنترلوك التقليدي يخزّن الحرارة، والأسطح العاكسة تبرد لكنها تردّ الشمس نحو الناس.\n\nيبرد جسم الإنسان حين يتبخّر العرق عن جلده. ونظام التاسوس يطبّق المبدأ نفسه على الأرض: انعكاس معتدل للشمس، مع تبريد نشط بالتبخير يسحب الحرارة من السطح. ويُركَّب فوق الرصيف القائم دون هدم.\n\n- أعلى حرارة لسطح الساحة: من **69.51°م** إلى نحو **41.19°م** (تقديري)\n- متوسط حرارة السطح: من **62.7°م** للإنترلوك إلى نحو **36.5°م** (تقديري)\n- مختبَر رقمياً على ساحة حقيقية في الرياض ببرنامج ENVI-met\n\nالتفاصيل التقنية للنظام، من مكوّنات ومقاطع وآلية تشغيل، غير منشورة لحماية الملكية الفكرية، وتُتاح للجهات المهتمة عند الطلب.",
     "gallery": [
       {
         "img": "/public/images/projects/breathing-flooring-system/surface-before-after.webp",
@@ -26,20 +26,23 @@
         "text": "مؤشر الحرارة المحسوسة (UTCI) على ارتفاع 1.4 م، أي ما يشعر به المصلّي والماشي فعلاً. يميناً الوضع الحالي، ويساراً مع النظام: تتراجع الحرارة المحسوسة في معظم الساحة، وتتسع مناطق الراحة النسبية (تقديري)."
       },
       {
-        "img": "/public/images/projects/breathing-flooring-system/oasis.webp",
-        "size": "medium",
-        "caption": "ظل فوق الرأس، وأرض باردة تحت القدم",
-        "text": "الأرض الباردة وحدها لا تكفي، والظل وحده لا يكفي. حين يجتمعان يصبح الجلوس خارجاً في نهار الرياض ممكناً: تصوّر لمقهى على الرصيف بأرضية التاسوس وظل علوي."
+        "img": "/public/images/projects/breathing-flooring-system/oasis-ar.webp",
+        "size": "wide",
+        "caption": "المقهى المجاور ومقهى التاسوس: الفرق محسوس",
+        "text": "الحرارة التي يشعر بها الجالس في ظهيرة الصيف (مؤشر UTCI): تحت الشمس على الرصيف المكشوف 56.2°م. وفي المقهى المجاور بالمظلات وحدها 51.6°م. وفي مقهى الواحة، حيث يجتمع الظل العلوي مع أرضية التاسوس، نحو 49.3°م (تقديري). فالأرض الباردة وحدها لا تكفي، والظل وحده لا يكفي، ومعاً يصنعان واحة."
       }
     ],
-    "seo_description": "التاسوس الحضري: الأرضيات التنفسية — ابتكار المعماري محمد بابكر لتبريد الساحات والأرصفة في المدن الحارة بالتبخير والانعكاس المعتدل، مختبَر بمحاكاة ENVI-met على ساحة في الرياض."
+    "seo_description": "التاسوس الحضري: الأرضيات التنفسية — ابتكار المعماري محمد بابكر لتبريد الساحات والأرصفة في المدن الحارة بالتبخير والانعكاس المعتدل، مختبَر بمحاكاة ENVI-met على ساحة في الرياض.",
+    "access_cta": "للاطلاع على التفاصيل التقنية الكاملة للابتكار، تواصل عبر واتساب",
+    "access_cta_short": "اطلب التفاصيل الكاملة",
+    "access_msg": "مرحباً، أرغب في الاطلاع على التفاصيل الكاملة لابتكار التاسوس الحضري (الأرضيات التنفسية)."
   },
   "en": {
     "title": "Urban Tasos: Breathing Flooring",
-    "client": "Engineering Hackathon — International Engineering Conference",
+    "client": "",
     "location": "Riyadh, Saudi Arabia",
     "summary": "Ground that sweats to cool down: an urban flooring system that turns hot plazas into places fit for life on summer afternoons.",
-    "body": "> **Engineering innovation — patent application in progress**\n\nOn summer afternoons, city sidewalks and plazas soak up the sun until the ground becomes harmful to walk or wait on. Existing solutions address half the problem: conventional interlock pavers store heat, and reflective surfaces stay cooler but bounce the sun back at people.\n\nThe human body cools as sweat evaporates from the skin. The Tasos system applies the same principle to the ground: moderate reflection of the sun combined with active evaporative cooling that draws heat from the surface. It installs over the existing pavement without demolition.\n\n- Hottest plaza surface point: from **69.51°C** to about **41.19°C** (estimated)\n- Average surface temperature: from **62.7°C** for interlock to about **36.5°C** (estimated)\n- Digitally tested on a real Riyadh plaza in ENVI-met\n- Presented in the engineering innovation track of the 2026 Engineering Hackathon\n\nThe system’s technical details, including components, sections and operation, are not published to protect intellectual property, and are available to interested parties on request through the contact page.",
+    "body": "> **Engineering innovation**\n\nOn summer afternoons, city sidewalks and plazas soak up the sun until the ground becomes harmful to walk or wait on. Existing solutions address half the problem: conventional interlock pavers store heat, and reflective surfaces stay cooler but bounce the sun back at people.\n\nThe human body cools as sweat evaporates from the skin. The Tasos system applies the same principle to the ground: moderate reflection of the sun combined with active evaporative cooling that draws heat from the surface. It installs over the existing pavement without demolition.\n\n- Hottest plaza surface point: from **69.51°C** to about **41.19°C** (estimated)\n- Average surface temperature: from **62.7°C** for interlock to about **36.5°C** (estimated)\n- Digitally tested on a real Riyadh plaza in ENVI-met\n\nThe system’s technical details, including components, sections and operation, are not published to protect intellectual property, and are available to interested parties on request.",
     "gallery": [
       {
         "img": "/public/images/projects/breathing-flooring-system/surface-before-after.webp",
@@ -54,12 +57,15 @@
         "text": "The Universal Thermal Climate Index (UTCI) at 1.4 m, the heat a worshipper or pedestrian actually feels. Right: the current state; left: with the system. Felt heat drops across most of the plaza and the zones of relative comfort grow (estimated)."
       },
       {
-        "img": "/public/images/projects/breathing-flooring-system/oasis.webp",
-        "size": "medium",
-        "caption": "Shade above, cool ground below",
-        "text": "Cool ground alone is not enough, and neither is shade alone. Together they make sitting outdoors in a Riyadh afternoon possible: a vision of a sidewalk café with Tasos flooring and overhead shade."
+        "img": "/public/images/projects/breathing-flooring-system/oasis-en.webp",
+        "size": "wide",
+        "caption": "The neighbouring café and the Tasos café: a difference you can feel",
+        "text": "The heat felt by someone seated on a summer afternoon (UTCI): 56.2°C in the sun on the exposed sidewalk; 51.6°C in the neighbouring café under umbrellas alone; and about 49.3°C (estimated) in the Oasis café, where overhead shade meets Tasos flooring. Cool ground alone is not enough, nor is shade alone; together they make an oasis."
       }
     ],
-    "seo_description": "Urban Tasos: Breathing Flooring — an innovation by architect Mohammed Babeker to cool plazas and sidewalks in hot cities through evaporation and moderate reflection, tested in ENVI-met on a Riyadh plaza."
+    "seo_description": "Urban Tasos: Breathing Flooring — an innovation by architect Mohammed Babeker to cool plazas and sidewalks in hot cities through evaporation and moderate reflection, tested in ENVI-met on a Riyadh plaza.",
+    "access_cta": "To view the full technical details of this innovation, contact via WhatsApp",
+    "access_cta_short": "Request full details",
+    "access_msg": "Hello, I would like to view the full details of the Urban Tasos (Breathing Flooring) innovation."
   }
 }
