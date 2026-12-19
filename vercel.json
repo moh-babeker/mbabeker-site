@@ -61,5 +61,18 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "mbabeker-site.vercel.app"
+        }
+      ],
+      "destination": "https://www.mbabeker.com/$1",
+      "permanent": true
+    }
   ]
 }
