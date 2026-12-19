@@ -1,28 +1,46 @@
 {
   "ar": {
-    "title": "فلل جرير",
+    "title": "4 فلل في قطعة واحدة",
     "slug": "jarir-villas",
     "category": "arch",
     "order": 2,
     "published": true,
     "year": "2025",
-    "cover": "/public/images/projects/jarir-villas/cover-axonometric.webp",
+    "cover": "/public/images/projects/jarir-villas/cover-gates.webp",
     "client": "جهة غير مصرح بها",
     "location": "حي جرير، الرياض",
-    "summary": "أربع فلل مستقلة على أرض واحدة، تتلاصق ظهراً لظهر وتبدو من الشارع مبنى واحداً هادئاً.",
-    "body": "> **أربع فلل سكنية — قيد التنفيذ**\n\nكيف تجتمع أربع فلل على أرض واحدة دون أن يفقد أي ساكن خصوصيته؟ تتلاصق الفلل ظهراً لظهر، وتفتح كل اثنتين منها على شارع، ويتشابك التوزيع الداخلي بحيث يبقى لكل جزء مدخله وهدوؤه.\n\n- **أربع** فلل مستقلة على أرض نحو **30 × 30 م**\n- ثلاثة طوابق لكل فيلا، وسطح مزروع\n- مدخلان وموقفا سيارة ودرجان لكل فيلا",
+    "summary": "أربع فلل على قطعة واحدة في حي جرير بالرياض، وكل فيلا وحدتان سكنيتان منفصلتان تماماً، بخصوصية كاملة وفراغات مريحة.",
+    "body": "> **فلل سكنية — قيد التنفيذ**\n\nالتحدي: أن تجتمع أربع فلل على قطعة واحدة، وأن يعيش في كل فيلا بيتان، دون أن يفقد أحد خصوصيته أو راحته. والحل توزيع يجعل كل بيت يعمل وحده: مدخل من الشارع، وموقف، ودرج خاص، ونوافذ لا تطل إلا على الشارع أو على أفنيته وسطوحه.\n\n- **4** فلل متساوية على قطعة نحو **30 × 30 م**\n- كل فيلا **وحدتان** منفصلتان تماماً، لكل منهما ثلاث غرف نوم ومجلس ومعيشة ومطبخ\n- واجهة بثلاثة مستويات: قاعدة تحفظ الخصوصية، وكتلة تطفو بشرائح تظلّل، وطابق متراجع خلف سطوح مزروعة",
     "gallery": [
+      {
+        "img": "/public/images/projects/jarir-villas/cover-axonometric.webp",
+        "size": "wide",
+        "caption": "أربع فلل في نسيج الحي",
+        "text": "قطعة واحدة بمساحة نحو 30 × 30 م بين شارعين، بعرض 12 م غرباً و10 م شرقاً. لم تُعامل الكتلة مبنى واحداً ضخماً، بل أربعة بيوت بمقياس الحي المحيط: ارتفاع متناسق مع الجوار، وطابق أخير متراجع يخفّف الحجم على الشارع، وسطوح مزروعة تطل على الشارعين."
+      },
+      {
+        "img": "/public/images/projects/jarir-villas/site-plan-villas.webp",
+        "size": "medium",
+        "caption": "قطعة واحدة، أربعة بيوت",
+        "text": "قُسّمت القطعة إلى أربع فلل متساوية بنحو 15 × 15 م، متلاصقة ظهراً لظهر وجنباً لجنب، تفتح فيلتان منها على كل شارع. الجداران المشتركان مصمتان تماماً، وكل النوافذ تتجه إلى الشارع أو إلى الأفنية والسطوح الخاصة بكل فيلا، فلا تطل نافذة على جار. ويقع درج كل فيلا ومنور التهوية عند مركز القطعة، فتبقى الواجهات حرة للغرف."
+      },
       {
         "img": "/public/images/projects/jarir-villas/street-view.webp",
         "size": "wide",
         "caption": "كتلة تطفو فوق الشارع",
-        "text": "ترتفع الكتلة الرئيسية عن الشارع، فتظلّل المداخل ومواقف السيارات تحتها. ويتراجع الطابق الأخير خلف سطح مزروع، فيخفّ حجم المبنى ويكسب السكان مساحة خارجية خاصة."
+        "text": "ترتفع الكتلة الرئيسية عن الشارع، فتظلّل المداخل ومواقف السيارات تحتها، ويحصل الساكن على مدخل مظلل من غير مظلات إضافية. ويتراجع الطابق الأخير خلف سطح مزروع، فيخفّ حجم المبنى ويكسب سكانه مساحة خارجية خاصة."
+      },
+      {
+        "img": "/public/images/projects/jarir-villas/elevation.webp",
+        "size": "wide",
+        "caption": "الواجهة: ثلاثة مستويات",
+        "text": "قاعدة بارتفاع 4.00 م من الجدران والبوابات المكسوة بالشرائح، تحفظ خصوصية المداخل والأفنية. فوقها كتلة بارتفاع 5.20 م بنوافذ طولية تحميها مصاريع من الشرائح الرأسية تقلّل وهج الشمس وتسمح بالهواء. ثم طابق أخير متراجع بارتفاع 2.80 م خلف السطوح المزروعة. ولكل وحدة بوابتها المرقّمة من 01 إلى 04."
       },
       {
         "img": "/public/images/projects/jarir-villas/front-view.webp",
         "size": "wide",
         "caption": "خصوصية تُفتح وتُغلق",
-        "text": "تكسو الواجهة شرائح رأسية تنفتح أجزاء منها كالمصاريع. يتحكم الساكن بالضوء والهواء والرؤية، وتتغيّر الواجهة مع حركة الحياة خلفها."
+        "text": "تنفتح أجزاء من الشرائح كالمصاريع، فيتحكم الساكن بالضوء والهواء والرؤية من الداخل. وتتغيّر الواجهة مع حياة البيت خلفها، فلا تبقى صماء ولا مكشوفة."
       },
       {
         "img": "/public/images/projects/jarir-villas/detail-corner.webp",
@@ -39,42 +57,60 @@
       {
         "img": "/public/images/projects/jarir-villas/plan-ground.webp",
         "size": "side",
-        "caption": "الطابق الأرضي: مدخلان لكل فيلا",
-        "text": "تتكوّن كل فيلا من جزأين متداخلين، لكل منهما مدخله وموقفه ودرجه. الجزء الأول، باللون الرملي، يضم المجلس وصالة الطعام والمعيشة. والثاني، باللون الأزرق، يصعد مباشرة إلى الأعلى."
+        "caption": "الطابق الأرضي: وحدتان ومدخلان",
+        "text": "كل فيلا مقسومة إلى وحدتين سكنيتين منفصلتين تماماً، لا تشتركان في باب ولا ممر ولا درج في أي طابق. الوحدة الأولى (الرملي) تبدأ هنا: مجلس رجال بمدخل للضيوف قرب البوابة، وصالة طعام ومعيشة تطلان على الحديقة الأمامية، ومطبخ رئيسي مع غرفة خادمة، وغرفة سائق عند المدخل. أما الوحدة الثانية (الأزرق) فلها في هذا الطابق مدخلها وموقفها ودرجها الخاص فقط."
       },
       {
         "img": "/public/images/projects/jarir-villas/plan-first.webp",
         "size": "side",
-        "caption": "الطابق الأول: حيث يلتقي الجزآن",
-        "text": "يتقاسم الجزآن الطابق دون أن يتقاطعا: غرف نوم الجزء الأول في جهة، ومعيشة الجزء الثاني ومطبخه ومجلسه في الجهة الأخرى."
+        "caption": "الطابق الأول: جاران لا يلتقيان",
+        "text": "تصعد الوحدة الأولى بدرجها الداخلي إلى ثلاث غرف نوم، منها غرفة رئيسية بمساحة نحو 3.40 × 5.70 م، ودورتي مياه. وتبدأ الوحدة الثانية في الجهة الأخرى من الطابق: معيشة ومطبخ ومجلس رجال مع صالة طعام. يفصل بينهما جدار مصمت، ولكل منهما درجه، فيعيش الجاران على الطابق نفسه دون أن يلتقيا."
       },
       {
         "img": "/public/images/projects/jarir-villas/plan-second.webp",
         "size": "side",
         "caption": "الطابق الثاني: غرف وسطح مزروع",
-        "text": "ثلاث غرف نوم للجزء الثاني، يحيط بها سطح مزروع يطل على الشارع من خلف حاجز يحفظ الخصوصية."
+        "text": "للوحدة الثانية: غرفة نوم رئيسية وغرفتا نوم، وغرفة خادمة ومخزن. ويحيط بالغرف سطح مزروع بمظلة يطل على الشارع من خلف حاجز يحفظ الخصوصية، فيصبح للوحدة العلوية فناؤها في السماء."
       }
     ],
-    "seo_description": "فلل جرير في الرياض من تصميم المعماري محمد بابكر: أربع فلل مستقلة على أرض واحدة، بواجهة من الشرائح الرأسية واللياسة المنقوشة وسطح مزروع."
+    "seo_description": "4 فلل في قطعة واحدة بحي جرير في الرياض، من تصميم المعماري محمد بابكر: كل فيلا وحدتان سكنيتان منفصلتان تماماً، بواجهة من الشرائح الرأسية واللياسة المنقوشة وسطوح مزروعة."
   },
   "en": {
-    "title": "Jarir Villas",
+    "title": "4 Villas on One Plot",
     "client": "Undisclosed client",
     "location": "Jarir District, Riyadh",
-    "summary": "Four independent villas on one plot, set back to back and reading from the street as a single calm building.",
-    "body": "> **Four residential villas — under construction**\n\nHow can four villas share one plot without any resident losing their privacy? The villas stand back to back, each pair opening onto its own street, and the interiors interlock so that every part keeps its own entrance and its own calm.\n\n- **Four** independent villas on a plot of about **30 × 30 m**\n- Three floors per villa, with a planted terrace\n- Two entrances, two car ports and two staircases per villa",
+    "summary": "Four villas on one plot in Jarir, Riyadh, each split into two fully separate homes, with complete privacy and comfortable spaces.",
+    "body": "> **Residential villas — under construction**\n\nThe challenge: fit four villas on one plot, with two households living in each, without anyone giving up privacy or comfort. The answer is a layout in which every home works on its own: its own entrance from the street, car port and private stair, and windows that look only onto the street or its own courts and terraces.\n\n- **4** equal villas on a plot of about **30 × 30 m**\n- Each villa holds **two** fully separate homes, each with three bedrooms, a majlis, living room and kitchen\n- A three-tier façade: a base that keeps privacy, a floating volume with shading slats, and a set-back top floor behind planted terraces",
     "gallery": [
+      {
+        "img": "/public/images/projects/jarir-villas/cover-axonometric.webp",
+        "size": "wide",
+        "caption": "Four villas in the fabric of the district",
+        "text": "A single plot of about 30 × 30 m between two streets, 12 m wide to the west and 10 m to the east. The mass is not treated as one large building but as four houses at the scale of the surrounding district: a height in tune with the neighbours, a set-back top floor that lightens the street front, and planted roof terraces overlooking both streets."
+      },
+      {
+        "img": "/public/images/projects/jarir-villas/site-plan-villas.webp",
+        "size": "medium",
+        "caption": "One plot, four houses",
+        "text": "The plot is divided into four equal villas of about 15 × 15 m, set back to back and side by side, with two villas opening onto each street. The shared walls are fully solid, and every window faces the street or the villa’s own courts and terraces, so no window overlooks a neighbour. Each villa’s stair and light well sit at the centre of the plot, leaving the façades free for the rooms."
+      },
       {
         "img": "/public/images/projects/jarir-villas/street-view.webp",
         "size": "wide",
         "caption": "A volume floating above the street",
-        "text": "The main volume lifts off the street, shading the entrances and car ports beneath it. The top floor steps back behind a planted terrace, lightening the building and giving residents a private outdoor space."
+        "text": "The main volume lifts off the street, shading the entrances and car ports beneath it, so residents arrive under shade without added canopies. The top floor steps back behind a planted terrace, lightening the building and giving its residents a private outdoor space."
+      },
+      {
+        "img": "/public/images/projects/jarir-villas/elevation.webp",
+        "size": "wide",
+        "caption": "The façade in three tiers",
+        "text": "A 4.00 m base of slatted walls and gates keeps the entrances and courts private. Above it, a 5.20 m volume with tall windows behind vertical-slat shutters that cut glare and let air through. Then a set-back 2.80 m top floor behind the planted terraces. Each unit has its own numbered gate, 01 to 04."
       },
       {
         "img": "/public/images/projects/jarir-villas/front-view.webp",
         "size": "wide",
         "caption": "Privacy that opens and closes",
-        "text": "Vertical slats wrap the façade, and parts of them swing open like shutters. Residents control light, air and views, and the façade changes with the life behind it."
+        "text": "Parts of the slats swing open like shutters, so residents control light, air and views from inside. The façade changes with the life of the house behind it, neither blank nor exposed."
       },
       {
         "img": "/public/images/projects/jarir-villas/detail-corner.webp",
@@ -91,22 +127,22 @@
       {
         "img": "/public/images/projects/jarir-villas/plan-ground.webp",
         "size": "side",
-        "caption": "Ground floor: two entrances per villa",
-        "text": "Each villa is made of two interlocking parts, each with its own entrance, car port and staircase. The first, in sand, holds the majlis, dining and living rooms. The second, in blue, leads straight upstairs."
+        "caption": "Ground floor: two units, two entrances",
+        "text": "Each villa is split into two fully separate homes that share no door, corridor or stair on any floor. The first unit (sand) starts here: a men’s majlis with a guest entrance by the gate, dining and living rooms facing the front garden, a main kitchen with a maid’s room, and a driver’s room at the entrance. On this floor the second unit (blue) has only its own entrance, car port and private stair."
       },
       {
         "img": "/public/images/projects/jarir-villas/plan-first.webp",
         "size": "side",
-        "caption": "First floor: where the two parts meet",
-        "text": "The two parts share this floor without crossing paths: bedrooms of the first on one side; living room, kitchen and majlis of the second on the other."
+        "caption": "First floor: neighbours who never meet",
+        "text": "The first unit climbs its internal stair to three bedrooms, including a master of about 3.40 × 5.70 m, and two bathrooms. The second unit begins on the other side of the floor: living room, kitchen, and a men’s majlis with dining. A solid wall separates them and each has its own stair, so two households share the level without ever meeting."
       },
       {
         "img": "/public/images/projects/jarir-villas/plan-second.webp",
         "size": "side",
         "caption": "Second floor: bedrooms and a planted terrace",
-        "text": "Three bedrooms for the second part, wrapped by a planted terrace that overlooks the street from behind a parapet that keeps it private."
+        "text": "For the second unit: a master bedroom and two bedrooms, a maid’s room and storage. A planted terrace with a shade umbrella wraps the rooms and overlooks the street from behind a privacy parapet, giving the upper home a courtyard in the sky."
       }
     ],
-    "seo_description": "Jarir Villas in Riyadh by architect Mohammed Babeker: four independent villas on one plot, with a façade of vertical slats and combed plaster and planted terraces."
+    "seo_description": "4 Villas on One Plot in Jarir, Riyadh, by architect Mohammed Babeker: each villa split into two fully separate homes, with a façade of vertical slats and combed plaster and planted terraces."
   }
 }
