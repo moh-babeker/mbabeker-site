@@ -1,13 +1,13 @@
 {
   "badge_en": "PROFESSIONAL OVERVIEW",
   "badge_ar": "نبذة مهنية",
-  "heading_en": "Merging Architectural Innovation with Urban Humanization",
-  "heading_ar": "دمج الابتكار المعماري مع الاستدامة والتخطيط الحضري",
-  "desc_en": "Over 9 years of extensive experience in architectural consultancy, technical office management, and urban master planning across Saudi Arabia and the UAE. Focused on humanizing cities and transforming public domains into vibrant, sustainable ecosystems.",
-  "desc_ar": "خبرة تمتد لأكثر من 9 سنوات في إعداد الدراسات المعمارية والتخطيطية، إدارة المكتب الفني، ومتابعة تنفيذ المشاريع الكبرى في السعودية والإمارات. أركز على تطوير حلول أنسنة المدن وتحويل الفضاءات العامة إلى بيئات جاذبة ومستدامة.",
+  "heading_en": "Designing places people want to live and stay in",
+  "heading_ar": "أصمّم أماكن يرغب الناس في العيش والبقاء فيها",
+  "desc_en": "Architect and urban planner with 9+ years across Saudi Arabia, the UAE and Sudan, working from the family villa to the public plaza. I take projects from concept to LOD 400 shop drawings and site handover, and I start from the climate: sun, shade and comfort shape the form before style does.",
+  "desc_ar": "معماري ومخطط حضري بخبرة تزيد على 9 سنوات في السعودية والإمارات والسودان، من الفيلا العائلية إلى الساحة العامة. آخذ المشروع من الفكرة إلى المخططات التنفيذية والتسليم في الموقع، وأبدأ دائماً من المناخ: الشمس والظل والراحة تحدد الشكل قبل الطراز.",
   "stat1_num": "+9 Yrs",
-  "stat1_label_en": "GCC Experience",
-  "stat1_label_ar": "سنوات خبرة بالخليج",
+  "stat1_label_en": "Years of Experience",
+  "stat1_label_ar": "سنوات خبرة",
   "stat2_num": "SCE",
   "stat2_label_en": "Accredited Engineer",
   "stat2_label_ar": "مهندس معتمد",
@@ -15,24 +15,28 @@
   "expertise_title_ar": "مجالات الاختصاص الرئيسة",
   "expertise_list": [
     {
-      "item_en": "Urban Planning & City Humanization Strategies",
-      "item_ar": "التخطيط الحضري وإستراتيجيات أنسنة المدن"
+      "item_en": "Architectural Design: Villas, Residential, Hospitality & Healthcare",
+      "item_ar": "التصميم المعماري: الفلل والسكني والفندقي والصحي"
     },
     {
-      "item_en": "Villas & Residential Architecture",
-      "item_ar": "تصميم الفلل والمشاريع السكنية"
+      "item_en": "Urban Design, Public Realm & City Humanization",
+      "item_ar": "التصميم الحضري والفراغات العامة وأنسنة المدن"
     },
     {
-      "item_en": "Architectural Design for Healthcare & Civic Facilities",
-      "item_ar": "التصميم المعماري للمرافق الصحية والمدنية"
+      "item_en": "Landscape & Climate-Responsive Design (Shade Studies, ENVI-met)",
+      "item_ar": "اللاندسكيب والتصميم المستجيب للمناخ (دراسات الظل، ENVI-met)"
     },
     {
-      "item_en": "Advanced Technical Office Operations & BIM Coordination",
-      "item_ar": "إدارة العمليات المتقدمة للمكاتب الفنية وتنسيق BIM"
+      "item_en": "Technical Office, BIM Coordination & LOD 400 Shop Drawings",
+      "item_ar": "المكتب الفني وتنسيق BIM والمخططات التنفيذية"
     },
     {
-      "item_en": "High-End Interior Architecture & Spatial Planning",
-      "item_ar": "العمارة الداخلية الفاخرة والتخطيط المكاني"
+      "item_en": "High-End Interior Architecture & Detailing",
+      "item_ar": "العمارة الداخلية الفاخرة وتفاصيلها"
+    },
+    {
+      "item_en": "Architectural Visualization & Presentation Films",
+      "item_ar": "الإظهار المعماري وأفلام العرض"
     },
     {
       "item_en": "Building Material Innovations (Breathing Flooring)",
