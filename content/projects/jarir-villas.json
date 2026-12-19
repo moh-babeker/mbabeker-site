@@ -19,6 +19,24 @@
         "text": "قطعة بمساحة نحو 30 × 30 م على شارعين، بعرض 12 م غرباً و10 م شرقاً. قُسّمت إلى أربع فلل متماثلة بنحو 15 × 15 م، متلاصقة ظهراً لظهر وجنباً لجنب، تتوجّه كل فيلتين إلى شارع. الجدران الفاصلة مصمتة بالكامل، ورُكّزت عناصر الحركة الرأسية والمناور في قلب القطعة، فبقيت الواجهات الخارجية متاحة للفراغات المعيشية."
       },
       {
+        "img": "/public/images/projects/jarir-villas/plan-ground.webp",
+        "size": "side",
+        "caption": "الطابق الأرضي: فصل من المدخل",
+        "text": "كل فيلا وحدتان مستقلتان وظيفياً، لا تشتركان في مدخل ولا ممر ولا درج في أي طابق. الوحدة الأولى (الرملي) تبدأ هنا بتوزيع يفصل نطاق الضيافة عن نطاق الأسرة: مجلس رجال بمدخل ضيوف مستقل قرب البوابة، وطعام ومعيشة على الحديقة الأمامية، ومطبخ رئيسي بغرفة خادمة، وغرفة سائق عند المدخل. أما الوحدة الثانية (الأزرق) فيقتصر حضورها في هذا الطابق على مدخلها وموقفها ودرجها الخاص."
+      },
+      {
+        "img": "/public/images/projects/jarir-villas/plan-first.webp",
+        "size": "side",
+        "caption": "الطابق الأول: منسوب واحد، وحدتان منفصلتان",
+        "text": "تصعد الوحدة الأولى بدرجها الداخلي إلى نطاق النوم: ثلاث غرف، منها غرفة رئيسية بنحو 3.40 × 5.70 م، ودورتا مياه. وتبدأ الوحدة الثانية على المنسوب نفسه بنطاقها النهاري: معيشة ومطبخ ومجلس رجال مع صالة طعام. يفصل بينهما جدار مصمت، ولكل منهما حركته الرأسية الخاصة."
+      },
+      {
+        "img": "/public/images/projects/jarir-villas/plan-second.webp",
+        "size": "side",
+        "caption": "الطابق الثاني: نطاق النوم وسطح خاص",
+        "text": "نطاق النوم للوحدة الثانية: غرفة رئيسية وغرفتا نوم، وغرفة خادمة ومخزن. ويحيط بالغرف سطح مزروع بمظلة، محاط بحاجز يحفظ الخصوصية تجاه الشارع، يعوّض الوحدة العلوية عن الحديقة الأرضية."
+      },
+      {
         "img": "/public/images/projects/jarir-villas/street-view.webp",
         "size": "wide",
         "caption": "كتلة معلّقة فوق المداخل",
@@ -53,24 +71,6 @@
         "size": "half",
         "caption": "فتحات هندسية عند المدخل",
         "text": ""
-      },
-      {
-        "img": "/public/images/projects/jarir-villas/plan-ground.webp",
-        "size": "side",
-        "caption": "الطابق الأرضي: فصل من المدخل",
-        "text": "كل فيلا وحدتان مستقلتان وظيفياً، لا تشتركان في مدخل ولا ممر ولا درج في أي طابق. الوحدة الأولى (الرملي) تبدأ هنا بتوزيع يفصل نطاق الضيافة عن نطاق الأسرة: مجلس رجال بمدخل ضيوف مستقل قرب البوابة، وطعام ومعيشة على الحديقة الأمامية، ومطبخ رئيسي بغرفة خادمة، وغرفة سائق عند المدخل. أما الوحدة الثانية (الأزرق) فيقتصر حضورها في هذا الطابق على مدخلها وموقفها ودرجها الخاص."
-      },
-      {
-        "img": "/public/images/projects/jarir-villas/plan-first.webp",
-        "size": "side",
-        "caption": "الطابق الأول: منسوب واحد، وحدتان منفصلتان",
-        "text": "تصعد الوحدة الأولى بدرجها الداخلي إلى نطاق النوم: ثلاث غرف، منها غرفة رئيسية بنحو 3.40 × 5.70 م، ودورتا مياه. وتبدأ الوحدة الثانية على المنسوب نفسه بنطاقها النهاري: معيشة ومطبخ ومجلس رجال مع صالة طعام. يفصل بينهما جدار مصمت، ولكل منهما حركته الرأسية الخاصة."
-      },
-      {
-        "img": "/public/images/projects/jarir-villas/plan-second.webp",
-        "size": "side",
-        "caption": "الطابق الثاني: نطاق النوم وسطح خاص",
-        "text": "نطاق النوم للوحدة الثانية: غرفة رئيسية وغرفتا نوم، وغرفة خادمة ومخزن. ويحيط بالغرف سطح مزروع بمظلة، محاط بحاجز يحفظ الخصوصية تجاه الشارع، يعوّض الوحدة العلوية عن الحديقة الأرضية."
       }
     ],
     "seo_description": "تجمّع سكني من 8 وحدات في قطعة واحدة بحي جرير في الرياض، من تصميم المعماري محمد بابكر: أربع فلل متلاصقة، كل منها وحدتان مستقلتان تماماً، بكاسرات شمس رأسية وسطوح مزروعة."
@@ -87,6 +87,24 @@
         "size": "medium",
         "caption": "Planning: four villas, eight units",
         "text": "A plot of about 30 × 30 m on two streets, 12 m wide to the west and 10 m to the east. It is divided into four identical villas of about 15 × 15 m, attached back to back and side by side, two facing each street. Party walls are fully solid, and vertical circulation and light wells are concentrated at the core of the plot, leaving the outer façades to the living spaces."
+      },
+      {
+        "img": "/public/images/projects/jarir-villas/plan-ground.webp",
+        "size": "side",
+        "caption": "Ground floor: separation from the entrance",
+        "text": "Each villa holds two functionally independent units that share no entrance, corridor or stair on any floor. The first unit (sand) starts here, with a layout that separates the guest zone from the family zone: a men’s majlis with its own guest entrance by the gate, dining and living rooms on the front garden, a main kitchen with a maid’s room, and a driver’s room at the entrance. On this floor the second unit (blue) is limited to its own entrance, car port and private stair."
+      },
+      {
+        "img": "/public/images/projects/jarir-villas/plan-first.webp",
+        "size": "side",
+        "caption": "First floor: one level, two separate units",
+        "text": "The first unit climbs its internal stair to the sleeping zone: three bedrooms, including a master of about 3.40 × 5.70 m, and two bathrooms. On the same level the second unit begins with its day zone: living room, kitchen, and a men’s majlis with dining. A solid wall separates them, and each has its own vertical circulation."
+      },
+      {
+        "img": "/public/images/projects/jarir-villas/plan-second.webp",
+        "size": "side",
+        "caption": "Second floor: sleeping zone and private terrace",
+        "text": "The second unit’s sleeping zone: a master bedroom and two bedrooms, a maid’s room and storage. A planted terrace with a shade umbrella wraps the rooms behind a privacy parapet to the street, giving the upper unit the equivalent of a ground-level garden."
       },
       {
         "img": "/public/images/projects/jarir-villas/street-view.webp",
@@ -123,24 +141,6 @@
         "size": "half",
         "caption": "Geometric openings at the entrance",
         "text": ""
-      },
-      {
-        "img": "/public/images/projects/jarir-villas/plan-ground.webp",
-        "size": "side",
-        "caption": "Ground floor: separation from the entrance",
-        "text": "Each villa holds two functionally independent units that share no entrance, corridor or stair on any floor. The first unit (sand) starts here, with a layout that separates the guest zone from the family zone: a men’s majlis with its own guest entrance by the gate, dining and living rooms on the front garden, a main kitchen with a maid’s room, and a driver’s room at the entrance. On this floor the second unit (blue) is limited to its own entrance, car port and private stair."
-      },
-      {
-        "img": "/public/images/projects/jarir-villas/plan-first.webp",
-        "size": "side",
-        "caption": "First floor: one level, two separate units",
-        "text": "The first unit climbs its internal stair to the sleeping zone: three bedrooms, including a master of about 3.40 × 5.70 m, and two bathrooms. On the same level the second unit begins with its day zone: living room, kitchen, and a men’s majlis with dining. A solid wall separates them, and each has its own vertical circulation."
-      },
-      {
-        "img": "/public/images/projects/jarir-villas/plan-second.webp",
-        "size": "side",
-        "caption": "Second floor: sleeping zone and private terrace",
-        "text": "The second unit’s sleeping zone: a master bedroom and two bedrooms, a maid’s room and storage. A planted terrace with a shade umbrella wraps the rooms behind a privacy parapet to the street, giving the upper unit the equivalent of a ground-level garden."
       }
     ],
     "seo_description": "A residential cluster of 8 units on one plot in Jarir, Riyadh, by architect Mohammed Babeker: four attached villas, each split into two fully independent units, with vertical sun-breakers and planted terraces.",
