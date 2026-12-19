@@ -2,13 +2,13 @@
   "items": [
     {
       "number": "01",
-      "title_en": "Breathing Flooring Innovation",
-      "title_ar": "ابتكار الأرضيات التنفسية",
-      "desc_en": "An innovative interactive flooring system designed for urban open spaces to promote natural cooling, storm-water drainage, and heat island mitigation.",
-      "desc_ar": "بحث وتصميم نظام أرضيات تفاعلي ومستدام مخصص للمساحات الحضرية والمناطق المفتوحة يعزز التبريد الطبيعي وتصريف مياه الأمطار وتقليل الاحتباس الحراري.",
-      "link_text_en": "Research Model Verified →",
-      "link_text_ar": "نموذج بحث موثق ←",
-      "url": "#"
+      "title_en": "Urban Tasos: Breathing Flooring",
+      "title_ar": "التاسوس الحضري: الأرضيات التنفسية",
+      "desc_en": "An urban flooring system that cools plazas and sidewalks through evaporation and moderate reflection, tested by simulation on a real Riyadh plaza.",
+      "desc_ar": "نظام أرضيات حضرية يبرد الساحات والأرصفة بالتبخير والانعكاس المعتدل، مختبَر بالمحاكاة على ساحة حقيقية في الرياض.",
+      "link_text_en": "View the innovation →",
+      "link_text_ar": "عرض الابتكار ←",
+      "url": "/projects/breathing-flooring-system"
     },
     {
       "number": "02",
